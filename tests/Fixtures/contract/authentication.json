@@ -1,0 +1,2990 @@
+{
+    "cases": [
+        {
+            "name": "discoverable es256",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "J0mqu0Ew-IqgO_WSJkGcvkblqfMpSK_h80BSDztPTD0"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "irt681ehTxmLrmOzNURdaxHW4PI",
+                    "public_key": "pQECAyYgASFYIHPxKVwhvHwCmY0tqhSZWxNcsa/hsnyX4MqErW93hxomIlgg8wtpFakSush3hE1NunmF/0JB3cQTL/fs3o+uALkZAr8=",
+                    "user_handle": "J0mqu0Ew-IqgO_WSJkGcvkblqfMpSK_h80BSDztPTD0",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-002604dae6e5",
+            "challenge": {
+                "challenge": "YVfcsQ8AiDFp5vtnqCKzmPARVInUxClc_siimFjvbDI",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": null,
+                "allowed_credential_hashes": []
+            },
+            "expectation": null,
+            "response": {
+                "id": "irt681ehTxmLrmOzNURdaxHW4PI",
+                "rawId": "irt681ehTxmLrmOzNURdaxHW4PI",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiWVZmY3NROEFpREZwNXZ0bnFDS3ptUEFSVkluVXhDbGNfc2lpbUZqdmJESSIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAABg",
+                    "signature": "MEQCIBOqp3Mwt_E9FbIyth_FYt5wTeYPH7i_DlYEB56v5K3tAiAqZFOHV7Q7YM4rXPbpcPOtLKP52ZHH0a2_tjrx9-lJ8w",
+                    "userHandle": "J0mqu0Ew-IqgO_WSJkGcvkblqfMpSK_h80BSDztPTD0"
+                },
+                "ceremonyId": "ceremony-002604dae6e5"
+            },
+            "verdict": {
+                "ok": true,
+                "passkey": 0,
+                "events": [
+                    {
+                        "event": "PasskeyAuthenticated"
+                    }
+                ],
+                "challenge_left": false,
+                "stored": [
+                    {
+                        "sign_count": 6,
+                        "backup_state": false,
+                        "last_used_at": "2026-12-04T23:10:46Z"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "discoverable rs256",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "3oYpEROwCwdGI_h7uoEMPKDQ-rDAQXGB4i3stFRu7rY"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "uwBfik5GG4kNtKPckb0noe_1rvM",
+                    "public_key": "pAEDAzkBACBZAQCxF7lFEfDyB8Mif7wqT6pYqk5WIjpsZPozNfDXEWDzLO7OmL7R+ZAJGU1+akTI/5r3zPrHWbgyyK3NNhRjiupJpcpUIjNr9RwkhdU06OU7a4HCuDZPnI5v8EoAD8ywHT+PK81aWlZvqsF4b2zfmJyaEuWBftxR+P7xHsewKSAG9vTHYJMLU4+0fno0MFIsRKvTv49TTaGE2426MC0jR5lfxY3G9yN0DA1UkRqy0FjZwUsJZDdPGTrpAka707IY95jBQD3+QHLfrGjuf5BJlKyynTkMy5UaE2690RZsIsqsTiF3b0/sWXYEjelTvyRZGcbmBdtczMOQeU6OGzZVFuhjIUMBAAE=",
+                    "user_handle": "3oYpEROwCwdGI_h7uoEMPKDQ-rDAQXGB4i3stFRu7rY",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-76dc5435e5d7",
+            "challenge": {
+                "challenge": "g7_3yaLmY5NIMNV8RHfFe0WT8hgAU5i_B1zMl9HxtC8",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": null,
+                "allowed_credential_hashes": []
+            },
+            "expectation": null,
+            "response": {
+                "id": "uwBfik5GG4kNtKPckb0noe_1rvM",
+                "rawId": "uwBfik5GG4kNtKPckb0noe_1rvM",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiZzdfM3lhTG1ZNU5JTU5WOFJIZkZlMFdUOGhnQVU1aV9CMXpNbDlIeHRDOCIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAABg",
+                    "signature": "SEq8gdXxRkTcFZ4RLwv4LvSc2y2n_rocy4TdwUAtX216Trl-m0SZJagICBhTxFVbGNKWSLcLxSmkRmKt1e8MwOOPVlNHhicMf4IsTONtXxCLvDCFFlQ8JbMMVoY5OCjBpACa9261OZsop6PtQB42B4eFphM9-70cFKLzbtMZMFlT2E-GMasXpXTUwPoC65v5dS595gTkuMW8rwOg9Pfhwc7zK-Pjd6UXXEU0zfvHsAK1o3zBeh_thvBN36J4jy4nkdR_AsEiEVYh5uStep09SqF1G4s-YWjooUC1Q-PUr4X4x1mtiBbFSJuptNt6oTViqhmRznPaKsYqXyxQ-12iqg",
+                    "userHandle": "3oYpEROwCwdGI_h7uoEMPKDQ-rDAQXGB4i3stFRu7rY"
+                },
+                "ceremonyId": "ceremony-76dc5435e5d7"
+            },
+            "verdict": {
+                "ok": true,
+                "passkey": 0,
+                "events": [
+                    {
+                        "event": "PasskeyAuthenticated"
+                    }
+                ],
+                "challenge_left": false,
+                "stored": [
+                    {
+                        "sign_count": 6,
+                        "backup_state": false,
+                        "last_used_at": "2026-12-04T23:10:46Z"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "discoverable eddsa",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "xA7kkUW-OUgdwPpoy-WR0Irgh0kDxNQbA52Vh6uLV28"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "R_LTXo9HlF87tKER_dOACzq_tt4",
+                    "public_key": "pAEBAycgBiFYIKj3J4/VSFc2E7LbsXtKCTFIcdEtoX7kyaLG86BkJfd0",
+                    "user_handle": "xA7kkUW-OUgdwPpoy-WR0Irgh0kDxNQbA52Vh6uLV28",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-fb0897fceb4c",
+            "challenge": {
+                "challenge": "fWh2OvmphtFN77sTmV8xVkwxJ_uKSmNR0HVh5BYKBww",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": null,
+                "allowed_credential_hashes": []
+            },
+            "expectation": null,
+            "response": {
+                "id": "R_LTXo9HlF87tKER_dOACzq_tt4",
+                "rawId": "R_LTXo9HlF87tKER_dOACzq_tt4",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiZldoMk92bXBodEZONzdzVG1WOHhWa3d4Sl91S1NtTlIwSFZoNUJZS0J3dyIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAABg",
+                    "signature": "lwvU9iAl1EApF14aHaRHDnNFYjnspT5ctEJKmit5Tu6SgmfjP0qWAYqU2ownVUAuVu2nTFBUelRLZ1P6sZx5Bg",
+                    "userHandle": "xA7kkUW-OUgdwPpoy-WR0Irgh0kDxNQbA52Vh6uLV28"
+                },
+                "ceremonyId": "ceremony-fb0897fceb4c"
+            },
+            "verdict": {
+                "ok": true,
+                "passkey": 0,
+                "events": [
+                    {
+                        "event": "PasskeyAuthenticated"
+                    }
+                ],
+                "challenge_left": false,
+                "stored": [
+                    {
+                        "sign_count": 6,
+                        "backup_state": false,
+                        "last_used_at": "2026-12-04T23:10:46Z"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "bound to its user, no user handle",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "AUdI4e5br9YO54qk3J2poSB_Rq1CFZfeWyCHRfPOhhY"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "eljTDLsWvRuzvgZOOvoRxpocJMg",
+                    "public_key": "pQECAyYgASFYIO+OuoWjprl+8u/uPUS5FoJisBOm+jF1y9xEOxSpN1UYIlgg4y2Hk3jVhbJKs87f2dO03hx5/bxSnZOlSb+x21USVsI=",
+                    "user_handle": "AUdI4e5br9YO54qk3J2poSB_Rq1CFZfeWyCHRfPOhhY",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-b19b9b77fe4d",
+            "challenge": {
+                "challenge": "z5EFaWeHbkFy_xFOy54raUtAfL-yhsdLPUyMdMcrl-U",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": "AUdI4e5br9YO54qk3J2poSB_Rq1CFZfeWyCHRfPOhhY",
+                "allowed_credential_hashes": [
+                    "12b803a7456294dbf3959f9c4cc7b58d05cb6873a95c9fbafb4d37552ad21d49"
+                ]
+            },
+            "expectation": null,
+            "response": {
+                "id": "eljTDLsWvRuzvgZOOvoRxpocJMg",
+                "rawId": "eljTDLsWvRuzvgZOOvoRxpocJMg",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiejVFRmFXZUhia0Z5X3hGT3k1NHJhVXRBZkwteWhzZExQVXlNZE1jcmwtVSIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAACQ",
+                    "signature": "MEYCIQDW93Y6JM5USrvcRaBLAj0dn-dm4YGaK5rgTG5yiOkZugIhAMFhVrAW8AwkVq_XnjlBCv75RZD2-H21Oh91HbXiPpc0"
+                },
+                "ceremonyId": "ceremony-b19b9b77fe4d"
+            },
+            "verdict": {
+                "ok": true,
+                "passkey": 0,
+                "events": [
+                    {
+                        "event": "PasskeyAuthenticated"
+                    }
+                ],
+                "challenge_left": false,
+                "stored": [
+                    {
+                        "sign_count": 9,
+                        "backup_state": false,
+                        "last_used_at": "2026-12-04T23:10:46Z"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "expectation of the owner",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "LVxSi-C8RzCzqQOTZ3gW9ooViQLgOKgH-Btg5xvM7_A"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "nyLmuNPsgsZJIzaZIfSo9rFXHoo",
+                    "public_key": "pQECAyYgASFYIPtDNWXRPaXnUniG0XFeSTob8v4wYGNTHz5gR//kfc97IlggZFKHn3q9gNoJ7WW1r1c/AXZIxqgRXToCeCd+00F5yRU=",
+                    "user_handle": "LVxSi-C8RzCzqQOTZ3gW9ooViQLgOKgH-Btg5xvM7_A",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-b30edbe2dbbe",
+            "challenge": {
+                "challenge": "1laEBVpYmSvr17q81PysOaD38_-dGyoSB-GWVZE5VaU",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": null,
+                "allowed_credential_hashes": []
+            },
+            "expectation": {
+                "owner": 0
+            },
+            "response": {
+                "id": "nyLmuNPsgsZJIzaZIfSo9rFXHoo",
+                "rawId": "nyLmuNPsgsZJIzaZIfSo9rFXHoo",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiMWxhRUJWcFltU3ZyMTdxODFQeXNPYUQzOF8tZEd5b1NCLUdXVlpFNVZhVSIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAABg",
+                    "signature": "MEUCIBgAVugeLV0K2AyUA6DND_uym1FmkpV91fwDDnuwv0yaAiEAiuwPCuSiqSUKZ33PhxOaxBtKUfoKzm8821dAVSKYqfs",
+                    "userHandle": "LVxSi-C8RzCzqQOTZ3gW9ooViQLgOKgH-Btg5xvM7_A"
+                },
+                "ceremonyId": "ceremony-b30edbe2dbbe"
+            },
+            "verdict": {
+                "ok": true,
+                "passkey": 0,
+                "events": [
+                    {
+                        "event": "PasskeyAuthenticated"
+                    }
+                ],
+                "challenge_left": false,
+                "stored": [
+                    {
+                        "sign_count": 6,
+                        "backup_state": false,
+                        "last_used_at": "2026-12-04T23:10:46Z"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "expectation of the owner type",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "5fN-B71T2dE8zZgS5ziBEF-3xbRDl-YmYD0GTFBTCqw"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "FIaiT1YFeziDlojtvKHBUZJ2wD8",
+                    "public_key": "pQECAyYgASFYIBDdkYpzdSXn4MW/IXqfoTGLKCugHzuGdSoPyR1w/VhDIlggmZSZ5+qFjL13O5WhdESaAqIlwkcfAZsddlM9ggSiAx0=",
+                    "user_handle": "5fN-B71T2dE8zZgS5ziBEF-3xbRDl-YmYD0GTFBTCqw",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-5ffd638f4903",
+            "challenge": {
+                "challenge": "yYHaVqyJi4Yoc4VnflbRLEudiTrmucq_b59N_V8ge9Q",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": null,
+                "allowed_credential_hashes": []
+            },
+            "expectation": {
+                "owner_type": "user"
+            },
+            "response": {
+                "id": "FIaiT1YFeziDlojtvKHBUZJ2wD8",
+                "rawId": "FIaiT1YFeziDlojtvKHBUZJ2wD8",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoieVlIYVZxeUppNFlvYzRWbmZsYlJMRXVkaVRybXVjcV9iNTlOX1Y4Z2U5USIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAABg",
+                    "signature": "MEYCIQCbKYpbDq3_htXEzS8W1a0lMpk7ExqYcHdpBi3NZfpc7AIhAP9QnsJmmaeDIPStFX-rNZkKuay0KEUiGbA0Zu-0eB8l",
+                    "userHandle": "5fN-B71T2dE8zZgS5ziBEF-3xbRDl-YmYD0GTFBTCqw"
+                },
+                "ceremonyId": "ceremony-5ffd638f4903"
+            },
+            "verdict": {
+                "ok": true,
+                "passkey": 0,
+                "events": [
+                    {
+                        "event": "PasskeyAuthenticated"
+                    }
+                ],
+                "challenge_left": false,
+                "stored": [
+                    {
+                        "sign_count": 6,
+                        "backup_state": false,
+                        "last_used_at": "2026-12-04T23:10:46Z"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "uv preferred, presence only",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "I36m6a43QAApp29rFuyZY-DNS63gpCyo3dJOemylaQw"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "wpoVOqNa2u_4rRdqPItuqDwSaYE",
+                    "public_key": "pQECAyYgASFYICeH1P1GNTmoT8IZAaaSrqiFfcAO8UOazlGqjPb3GYJiIlgg6pFUPHpz7qE1TsC2/VimE5T6oTm9sZsKH5vYHAKfMo0=",
+                    "user_handle": "I36m6a43QAApp29rFuyZY-DNS63gpCyo3dJOemylaQw",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-ab9bbee01347",
+            "challenge": {
+                "challenge": "eXWtcr3aFmTy94rX_TyzenCR-W1uZi5OnLIJbr4N8rI",
+                "user_verification": "preferred",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": null,
+                "allowed_credential_hashes": []
+            },
+            "expectation": null,
+            "response": {
+                "id": "wpoVOqNa2u_4rRdqPItuqDwSaYE",
+                "rawId": "wpoVOqNa2u_4rRdqPItuqDwSaYE",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiZVhXdGNyM2FGbVR5OTRyWF9UeXplbkNSLVcxdVppNU9uTElKYnI0TjhySSIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcBAAAABg",
+                    "signature": "MEQCIG98quHhkDgPz0Uh21NqAYpXbfNU_5uyJGK2E47Lw0sEAiAhIufH16up7f8TQIjclkQLVQikqvm7nF9XYmtYwKebrQ",
+                    "userHandle": "I36m6a43QAApp29rFuyZY-DNS63gpCyo3dJOemylaQw"
+                },
+                "ceremonyId": "ceremony-ab9bbee01347"
+            },
+            "verdict": {
+                "ok": true,
+                "passkey": 0,
+                "events": [
+                    {
+                        "event": "PasskeyAuthenticated"
+                    }
+                ],
+                "challenge_left": false,
+                "stored": [
+                    {
+                        "sign_count": 6,
+                        "backup_state": false,
+                        "last_used_at": "2026-12-04T23:10:46Z"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "backup state recorded",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "nCEy2MTjvL0g8hOGSB_VqfsL5EXxAkwIFFiANZAS2QE"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "POrNI_SvVmKD7nBpHeaHehDT5_0",
+                    "public_key": "pQECAyYgASFYIPdLYSWFBQoIolUp0JOOcl5Ib9Kkz1beS3hpjX4zE5qPIlggylWtmtv4qEa3BGRsjDZ7KltIaDSYZGFCUvufhfADre8=",
+                    "user_handle": "nCEy2MTjvL0g8hOGSB_VqfsL5EXxAkwIFFiANZAS2QE",
+                    "sign_count": 5,
+                    "backup_eligible": true,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-531e4cb24941",
+            "challenge": {
+                "challenge": "HSHys61IBlmsNefh-2pPRFVvTUlDLzRvZUuIpVphMRI",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": null,
+                "allowed_credential_hashes": []
+            },
+            "expectation": null,
+            "response": {
+                "id": "POrNI_SvVmKD7nBpHeaHehDT5_0",
+                "rawId": "POrNI_SvVmKD7nBpHeaHehDT5_0",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiSFNIeXM2MUlCbG1zTmVmaC0ycFBSRlZ2VFVsREx6UnZaVXVJcFZwaE1SSSIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcdAAAABg",
+                    "signature": "MEQCICppzKIjc08H7XPfK0hMGjgHPNSbdtd_yDfioz5eWtsGAiB3MGYCtTcrbpAQ12Xz1WIBECwApnbYqT3XQqkMzBySuw",
+                    "userHandle": "nCEy2MTjvL0g8hOGSB_VqfsL5EXxAkwIFFiANZAS2QE"
+                },
+                "ceremonyId": "ceremony-531e4cb24941"
+            },
+            "verdict": {
+                "ok": true,
+                "passkey": 0,
+                "events": [
+                    {
+                        "event": "PasskeyAuthenticated"
+                    }
+                ],
+                "challenge_left": false,
+                "stored": [
+                    {
+                        "sign_count": 6,
+                        "backup_state": true,
+                        "last_used_at": "2026-12-04T23:10:46Z"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "counter regression flagged",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "ljKSq4sdhswHxWScKMHGPLo7jCNgND0nVq4Y-Khm95Y"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "JLC4ah1KPDe-Oi0XvVh9Th5ZKrw",
+                    "public_key": "pQECAyYgASFYIGAKZyUeCa42WUlDiafip1gqr9EOGW40rf++w2KI/jrnIlggW4Ewd4e+dSPJ+U8MQLy0qxZD7Jf2XSRDJc2mX/sERiY=",
+                    "user_handle": "ljKSq4sdhswHxWScKMHGPLo7jCNgND0nVq4Y-Khm95Y",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-f18d4f186f7c",
+            "challenge": {
+                "challenge": "NHPBYImMlG6Lc8iotMsIyDn1VAKpfvF3WpLybUiriL4",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": null,
+                "allowed_credential_hashes": []
+            },
+            "expectation": null,
+            "response": {
+                "id": "JLC4ah1KPDe-Oi0XvVh9Th5ZKrw",
+                "rawId": "JLC4ah1KPDe-Oi0XvVh9Th5ZKrw",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiTkhQQllJbU1sRzZMYzhpb3RNc0l5RG4xVkFLcGZ2RjNXcEx5YlVpcmlMNCIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAAAw",
+                    "signature": "MEYCIQC6j4y0nPMS3FJP9hiDodywFw8e4E0AfpFXoUSMcduuawIhANEtB98Ip0MjP3GObUCEyJvu2tbwf-z6YgzCT5siVs6N",
+                    "userHandle": "ljKSq4sdhswHxWScKMHGPLo7jCNgND0nVq4Y-Khm95Y"
+                },
+                "ceremonyId": "ceremony-f18d4f186f7c"
+            },
+            "verdict": {
+                "ok": true,
+                "passkey": 0,
+                "events": [
+                    {
+                        "event": "PasskeySignCountRegressed",
+                        "stored": 5,
+                        "received": 3
+                    },
+                    {
+                        "event": "PasskeyAuthenticated"
+                    }
+                ],
+                "challenge_left": false,
+                "stored": [
+                    {
+                        "sign_count": 5,
+                        "backup_state": false,
+                        "last_used_at": "2026-12-04T23:10:46Z"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "counter repeat flagged",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "kHAUJ5OtOzvpwWYMxzXIDkiBoKEO-d8Wd3YX_J_aswE"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "bNkc6UgPGFsqDBXgd5EbCud_mCM",
+                    "public_key": "pQECAyYgASFYIKxO8q5WDIk6Abrdq52+CFbCcJJIw1S8p8gvy9NtZDBlIlggtiVoqzxjfHWVpJQ2mLkeC5IDz90C/vZAB10S8BmDvGo=",
+                    "user_handle": "kHAUJ5OtOzvpwWYMxzXIDkiBoKEO-d8Wd3YX_J_aswE",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-eafd47cec3fa",
+            "challenge": {
+                "challenge": "qA4q1hY1-WHXPgpUpQtJC98sTLrxZX9HXwscYYqW-6U",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": null,
+                "allowed_credential_hashes": []
+            },
+            "expectation": null,
+            "response": {
+                "id": "bNkc6UgPGFsqDBXgd5EbCud_mCM",
+                "rawId": "bNkc6UgPGFsqDBXgd5EbCud_mCM",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoicUE0cTFoWTEtV0hYUGdwVXBRdEpDOThzVExyeFpYOUhYd3NjWVlxVy02VSIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAABQ",
+                    "signature": "MEUCIQDihBKFR4kkHvQp5XZ00lPe2P3cuucinrSjtI8JBENo4gIgH-1q2C72lJHLoiIKgiXbWgBiaCsou0sSiaYcY6n1H2Q",
+                    "userHandle": "kHAUJ5OtOzvpwWYMxzXIDkiBoKEO-d8Wd3YX_J_aswE"
+                },
+                "ceremonyId": "ceremony-eafd47cec3fa"
+            },
+            "verdict": {
+                "ok": true,
+                "passkey": 0,
+                "events": [
+                    {
+                        "event": "PasskeySignCountRegressed",
+                        "stored": 5,
+                        "received": 5
+                    },
+                    {
+                        "event": "PasskeyAuthenticated"
+                    }
+                ],
+                "challenge_left": false,
+                "stored": [
+                    {
+                        "sign_count": 5,
+                        "backup_state": false,
+                        "last_used_at": "2026-12-04T23:10:46Z"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "counter regression rejected",
+            "now": "2026-12-04T23:10:46Z",
+            "config": {
+                "sign_count_policy": "reject"
+            },
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "yimEY-hPuW48NLE3JLqDRqimzQj0Ec2UX44LhdBe6X8"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "7bkQ6klNub1LPstDXyY1zgXVGI4",
+                    "public_key": "pQECAyYgASFYIHAv72OUElmzJhBhXO64lJKPw6VaD9CkjQps/XRPS/O5IlggNjIyjVBXQLWS0wlvkwk01uSAeP4FlF9qy5s7RX99Vf0=",
+                    "user_handle": "yimEY-hPuW48NLE3JLqDRqimzQj0Ec2UX44LhdBe6X8",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-81438c2c2fd2",
+            "challenge": {
+                "challenge": "VA7Xc_vrFY007LXAGvOVvC41Fb3inudouf0iy_oOTtY",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": null,
+                "allowed_credential_hashes": []
+            },
+            "expectation": null,
+            "response": {
+                "id": "7bkQ6klNub1LPstDXyY1zgXVGI4",
+                "rawId": "7bkQ6klNub1LPstDXyY1zgXVGI4",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiVkE3WGNfdnJGWTAwN0xYQUd2T1Z2QzQxRmIzaW51ZG91ZjBpeV9vT1R0WSIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAAAw",
+                    "signature": "MEQCIB77aJOxj9s5jIqQiM1l6FN-mI4O3OFjtJ4hqYPW5TL3AiAYONkRUYH5zVE9IXKInYdIYgm8FgJ9NOAUx2PY1pTYfQ",
+                    "userHandle": "yimEY-hPuW48NLE3JLqDRqimzQj0Ec2UX44LhdBe6X8"
+                },
+                "ceremonyId": "ceremony-81438c2c2fd2"
+            },
+            "verdict": {
+                "ok": false,
+                "error": "SignCountRegression",
+                "message": "The signature counter did not advance. (3 <= 5)",
+                "events": [],
+                "challenge_left": false,
+                "stored": [
+                    {
+                        "sign_count": 5,
+                        "backup_state": false,
+                        "last_used_at": null
+                    }
+                ]
+            }
+        },
+        {
+            "name": "counterless authenticator",
+            "now": "2026-12-04T23:10:46Z",
+            "config": {
+                "sign_count_policy": "reject"
+            },
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "JsPosaaNaG_d2ncyPtkQZumybzLc6qVJTY_qdDgfK9o"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "vTsS9CsCGcUbBFLRTTAfOZMjLAQ",
+                    "public_key": "pQECAyYgASFYIClRi85t7S3ULST5NrlJ5ncIPNahlkQa/ACPC4lP4coyIlggemGh8bPWunWbifn1gznR7y2TDZP2mmXFKpayWz3CPtY=",
+                    "user_handle": "JsPosaaNaG_d2ncyPtkQZumybzLc6qVJTY_qdDgfK9o",
+                    "sign_count": 0,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-78fb774a49d4",
+            "challenge": {
+                "challenge": "iFMYgGKo4vvUibj0xyzUdVa_DxxmKPNhWSbL0Na7AMU",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": null,
+                "allowed_credential_hashes": []
+            },
+            "expectation": null,
+            "response": {
+                "id": "vTsS9CsCGcUbBFLRTTAfOZMjLAQ",
+                "rawId": "vTsS9CsCGcUbBFLRTTAfOZMjLAQ",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiaUZNWWdHS280dnZVaWJqMHh5elVkVmFfRHh4bUtQTmhXU2JMME5hN0FNVSIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAAAA",
+                    "signature": "MEUCIQCfdg2YaEOD-NTCSmJ1qSii-vSEkoAKfWK8YD2iHLWGtAIgQZ9K4Rkzub4k_SSjSivgWlkcu53-7mq5Pehif1rvcBA",
+                    "userHandle": "JsPosaaNaG_d2ncyPtkQZumybzLc6qVJTY_qdDgfK9o"
+                },
+                "ceremonyId": "ceremony-78fb774a49d4"
+            },
+            "verdict": {
+                "ok": true,
+                "passkey": 0,
+                "events": [
+                    {
+                        "event": "PasskeyAuthenticated"
+                    }
+                ],
+                "challenge_left": false,
+                "stored": [
+                    {
+                        "sign_count": 0,
+                        "backup_state": false,
+                        "last_used_at": "2026-12-04T23:10:46Z"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "counter drops to zero",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "qVNvlrH226doFirYaBbt1ZsjWxCu340cmVUqF9ux8cg"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "G5da6-O2kGX7y2CWcP2QBYTS7Ug",
+                    "public_key": "pQECAyYgASFYIBhnRELfpD3n2tn3LL3UG1jAgkAfT2KeJrIHCfgnwKmYIlggsgBZQedZURCcjWJcLEFUu0ue6WdWFZ5cMQvwoyoF9dw=",
+                    "user_handle": "qVNvlrH226doFirYaBbt1ZsjWxCu340cmVUqF9ux8cg",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-b771b75ec254",
+            "challenge": {
+                "challenge": "1ex6yn0HNWe5vgsOflHDf_s24kUDglKfE5vTVZasekI",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": null,
+                "allowed_credential_hashes": []
+            },
+            "expectation": null,
+            "response": {
+                "id": "G5da6-O2kGX7y2CWcP2QBYTS7Ug",
+                "rawId": "G5da6-O2kGX7y2CWcP2QBYTS7Ug",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiMWV4NnluMEhOV2U1dmdzT2ZsSERmX3MyNGtVRGdsS2ZFNXZUVlphc2VrSSIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAAAA",
+                    "signature": "MEUCIH0ndvOX088xBozCJL_F4wXXfkX0b2c--X3YjxGkXiT-AiEAlAZgTYtfwVwLTQWLcTyXRD2laIHoAWFt_8nmJ7n6bBM",
+                    "userHandle": "qVNvlrH226doFirYaBbt1ZsjWxCu340cmVUqF9ux8cg"
+                },
+                "ceremonyId": "ceremony-b771b75ec254"
+            },
+            "verdict": {
+                "ok": true,
+                "passkey": 0,
+                "events": [
+                    {
+                        "event": "PasskeySignCountRegressed",
+                        "stored": 5,
+                        "received": 0
+                    },
+                    {
+                        "event": "PasskeyAuthenticated"
+                    }
+                ],
+                "challenge_left": false,
+                "stored": [
+                    {
+                        "sign_count": 5,
+                        "backup_state": false,
+                        "last_used_at": "2026-12-04T23:10:46Z"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "unknown credential",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "gXqHJvPlVAwdrRkkZVKPrN1SIBthM7QYo4m1TCHayQU"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "G-Ix6YvRk83wmYrgeiHf94KEeK8",
+                    "public_key": "pQECAyYgASFYIOJ/6N71mxlPS+934W6d/lxwkOmkY0cDLAcRO5ubB0rAIlgg9NVqXuUxg4bXjgCJmQW2VRryOtGyjp7gJpzBSgixohw=",
+                    "user_handle": "gXqHJvPlVAwdrRkkZVKPrN1SIBthM7QYo4m1TCHayQU",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-2c5fe6a0ae0f",
+            "challenge": {
+                "challenge": "pnqm8LhsCPPe5Gi_TdMRiSWtJPps86NNCk_TD-DwyIo",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": null,
+                "allowed_credential_hashes": []
+            },
+            "expectation": null,
+            "response": {
+                "id": "Znfggh7LMVx0y6ohX3rTtPpZbfA",
+                "rawId": "Znfggh7LMVx0y6ohX3rTtPpZbfA",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoicG5xbThMaHNDUFBlNUdpX1RkTVJpU1d0SlBwczg2Tk5Da19URC1Ed3lJbyIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAAAQ",
+                    "signature": "MEQCIHYkpAi3dqO_qjuNLy4rmX1M6bbWCUDVKoPj81_CCJLJAiBh3GnP1Iqog9etpWsM1fJQCxnLmzqY39u2DIWWwt46ww",
+                    "userHandle": "gXqHJvPlVAwdrRkkZVKPrN1SIBthM7QYo4m1TCHayQU"
+                },
+                "ceremonyId": "ceremony-2c5fe6a0ae0f"
+            },
+            "verdict": {
+                "ok": false,
+                "error": "CredentialNotFound",
+                "message": "No matching passkey could be found.",
+                "events": [],
+                "challenge_left": true,
+                "stored": [
+                    {
+                        "sign_count": 5,
+                        "backup_state": false,
+                        "last_used_at": null
+                    }
+                ]
+            }
+        },
+        {
+            "name": "user handle of another account",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "QKaz0BPgidT9DsUTJTqUMiX5W4ux6Uyu4smSOfGqteQ"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "tRpOkSbOjqbTk1UafCz9s3_sC_Y",
+                    "public_key": "pQECAyYgASFYIENtcN6LdckB0LiC2A8jZ7jTVftt08DfXbzj5+z73KHgIlggN232rtybam7Mp0ZeCR74ckLArbBIF+Ddj0R5FrDXn1A=",
+                    "user_handle": "QKaz0BPgidT9DsUTJTqUMiX5W4ux6Uyu4smSOfGqteQ",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-46d301af26a8",
+            "challenge": {
+                "challenge": "RcYqVJhdDn9UylKvjX3i-El7JSmhze6cu8cyYG7BY5Y",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": null,
+                "allowed_credential_hashes": []
+            },
+            "expectation": null,
+            "response": {
+                "id": "tRpOkSbOjqbTk1UafCz9s3_sC_Y",
+                "rawId": "tRpOkSbOjqbTk1UafCz9s3_sC_Y",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiUmNZcVZKaGREbjlVeWxLdmpYM2ktRWw3SlNtaHplNmN1OGN5WUc3Qlk1WSIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAAAQ",
+                    "signature": "MEUCIB_X0d8zdzdtbTADTU3nWMGbp-9leMbfPjpFIOkDROm0AiEA3AiIVeOUsS4q5gsFEZdvK59dlBNBFgNoP3DDDrt9E1M",
+                    "userHandle": "cz6WvTPz6TXwAI4qQsYAElTPgr12cHUeKwIzzt2MENg"
+                },
+                "ceremonyId": "ceremony-46d301af26a8"
+            },
+            "verdict": {
+                "ok": false,
+                "error": "CredentialNotFound",
+                "message": "No matching passkey could be found.",
+                "events": [],
+                "challenge_left": true,
+                "stored": [
+                    {
+                        "sign_count": 5,
+                        "backup_state": false,
+                        "last_used_at": null
+                    }
+                ]
+            }
+        },
+        {
+            "name": "revoked credential",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "jtDuaRv2p3oJTYKeLHU5ktqBuew2PhixpxHqhbO6jL4"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "1iPRVsFk19TqtaCfvCk1sT_Fx3Y",
+                    "public_key": "pQECAyYgASFYIPLXdm9e8S6v7U4qCFG0tRJul0cRAHOB1lpCBhqGgOOCIlggXMpv81TlTQrHBMsm3A6Jqi5T0WiFZWHu4+Pi4d6y5Ao=",
+                    "user_handle": "jtDuaRv2p3oJTYKeLHU5ktqBuew2PhixpxHqhbO6jL4",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": true
+                }
+            ],
+            "ceremony_id": "ceremony-65dfb11d3b0d",
+            "challenge": {
+                "challenge": "JJilCHfhR5It3NAMR4QFNZ-TdK8yi-KGO8XAiWTyWVM",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": null,
+                "allowed_credential_hashes": []
+            },
+            "expectation": null,
+            "response": {
+                "id": "1iPRVsFk19TqtaCfvCk1sT_Fx3Y",
+                "rawId": "1iPRVsFk19TqtaCfvCk1sT_Fx3Y",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiSkppbENIZmhSNUl0M05BTVI0UUZOWi1UZEs4eWktS0dPOFhBaVdUeVdWTSIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAAAQ",
+                    "signature": "MEYCIQCc0xuNpL3Snukn8aQdgIJ0IS2FiHOJmjZMK60qhwCVtQIhAJ9HZmDdMIk7HkjijaINzGG7v3PQdCZe7o3cSk4kOmYB",
+                    "userHandle": "jtDuaRv2p3oJTYKeLHU5ktqBuew2PhixpxHqhbO6jL4"
+                },
+                "ceremonyId": "ceremony-65dfb11d3b0d"
+            },
+            "verdict": {
+                "ok": false,
+                "error": "CredentialNotFound",
+                "message": "No matching passkey could be found.",
+                "events": [],
+                "challenge_left": true,
+                "stored": [
+                    {
+                        "sign_count": 5,
+                        "backup_state": false,
+                        "last_used_at": null
+                    }
+                ]
+            }
+        },
+        {
+            "name": "owner deleted",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "QGg_4RovcScgcu6hfeysdgbtPs82GZrK4xqA_q7F5ko",
+                    "deleted": true
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "OupW3CMK8ZTY1Ha5P8DJQoF_maE",
+                    "public_key": "pQECAyYgASFYIFghWnlNvJU5FS3ZqAT0I/8ph5d3mmO4A+d+5OSGbEl+IlggqGkZypwfiDp6I0Jo//V4RB5qXsSLXXrafspny0QcoXY=",
+                    "user_handle": "QGg_4RovcScgcu6hfeysdgbtPs82GZrK4xqA_q7F5ko",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-db6a3a7739e1",
+            "challenge": {
+                "challenge": "2FLAwpD8oaczdoncxbt9v1lY_HiFmH74v3blAgh6sI4",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": null,
+                "allowed_credential_hashes": []
+            },
+            "expectation": null,
+            "response": {
+                "id": "OupW3CMK8ZTY1Ha5P8DJQoF_maE",
+                "rawId": "OupW3CMK8ZTY1Ha5P8DJQoF_maE",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiMkZMQXdwRDhvYWN6ZG9uY3hidDl2MWxZX0hpRm1INzR2M2JsQWdoNnNJNCIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAAAQ",
+                    "signature": "MEUCIQDWwMEigCmLUDPP09HFhNQgP8yBf1uiih6sO9SLrezyDgIgaHziW2tM5anjpdI3dGI9oqFJ2-_W6nNpiN64W1wj3cA",
+                    "userHandle": "QGg_4RovcScgcu6hfeysdgbtPs82GZrK4xqA_q7F5ko"
+                },
+                "ceremonyId": "ceremony-db6a3a7739e1"
+            },
+            "verdict": {
+                "ok": false,
+                "error": "CredentialNotFound",
+                "message": "No matching passkey could be found.",
+                "events": [],
+                "challenge_left": true,
+                "stored": [
+                    {
+                        "sign_count": 5,
+                        "backup_state": false,
+                        "last_used_at": null
+                    }
+                ]
+            }
+        },
+        {
+            "name": "owner holds another handle",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "x4y-vmiDsDLsWpwg8XYnup4dZUWnuJyXbfatN2Wlejs"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "ik7ZGNF3HiRwsRwRjBaqFbbVFEc",
+                    "public_key": "pQECAyYgASFYINJwv8r7jMpTEbMvKAyqZEE/qo1RK2JxxelNILP16/WpIlggsktzkin4lCuoJpp4eYw/uNoM/vp1ZZZRA4ZHY3BQCWY=",
+                    "user_handle": "cKeZwA0lmRSKjIpXY2nxGCrGHWpxO-I2j9nBM2VLkWk",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-3d4de6bcdde6",
+            "challenge": {
+                "challenge": "3MJgUemCmhpXFj07R0fRn8IAYeADHatUXOytH--ApcY",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": null,
+                "allowed_credential_hashes": []
+            },
+            "expectation": null,
+            "response": {
+                "id": "ik7ZGNF3HiRwsRwRjBaqFbbVFEc",
+                "rawId": "ik7ZGNF3HiRwsRwRjBaqFbbVFEc",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiM01KZ1VlbUNtaHBYRmowN1IwZlJuOElBWWVBREhhdFVYT3l0SC0tQXBjWSIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAAAQ",
+                    "signature": "MEUCIQCZaMXZS1CfZUSvtTwk7JUm2bHzryEVAALR5QSG0EmZQAIgfDZuVwITGj2eCgbLQD1tbhK2pv-T8H8wrtGQw5WlVx0",
+                    "userHandle": "cKeZwA0lmRSKjIpXY2nxGCrGHWpxO-I2j9nBM2VLkWk"
+                },
+                "ceremonyId": "ceremony-3d4de6bcdde6"
+            },
+            "verdict": {
+                "ok": false,
+                "error": "CredentialNotFound",
+                "message": "No matching passkey could be found.",
+                "events": [],
+                "challenge_left": true,
+                "stored": [
+                    {
+                        "sign_count": 5,
+                        "backup_state": false,
+                        "last_used_at": null
+                    }
+                ]
+            }
+        },
+        {
+            "name": "owner type that resolves to nothing",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "ghost",
+                    "handle": "bel2Uwwg1gU5aVzQIeoph52cvci2mC9ryfOmoj-doEU"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "2CF5wkyg4fzvCyDCcIGzYbQvzUA",
+                    "public_key": "pQECAyYgASFYIHX3i7JtbqOoqkZPxKr1AfNKhVNKLQQlVJzcbNWZEeXfIlggthXpbR1ILPvUxqDZNQJHXe+z4d3Xew7aMDNGoHtM0QA=",
+                    "user_handle": "bel2Uwwg1gU5aVzQIeoph52cvci2mC9ryfOmoj-doEU",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-d5ceb783aee6",
+            "challenge": {
+                "challenge": "2LL2MZNqfgOq-ZR4SQGOgowoSsLwPJ9SqynDpHUNiZ0",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": null,
+                "allowed_credential_hashes": []
+            },
+            "expectation": null,
+            "response": {
+                "id": "2CF5wkyg4fzvCyDCcIGzYbQvzUA",
+                "rawId": "2CF5wkyg4fzvCyDCcIGzYbQvzUA",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiMkxMMk1aTnFmZ09xLVpSNFNRR09nb3dvU3NMd1BKOVNxeW5EcEhVTmlaMCIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAAAQ",
+                    "signature": "MEUCIQC26BFfN42ufjBQPiboD3BU9AfxNC-QBG7wpg4OSm9T1AIgVWMfbR-ucty7dDRY1H6SQV8nPxskFLiVcHpnhVr_RSg",
+                    "userHandle": "bel2Uwwg1gU5aVzQIeoph52cvci2mC9ryfOmoj-doEU"
+                },
+                "ceremonyId": "ceremony-d5ceb783aee6"
+            },
+            "verdict": {
+                "ok": false,
+                "error": "CredentialNotFound",
+                "message": "No matching passkey could be found.",
+                "events": [],
+                "challenge_left": true,
+                "stored": [
+                    {
+                        "sign_count": 5,
+                        "backup_state": false,
+                        "last_used_at": null
+                    }
+                ]
+            }
+        },
+        {
+            "name": "expectation of another owner type",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "client",
+                    "handle": "DLuM4v-WF_z4prtJuUc3YvcB4_k6A0puulVhlRIq6k0"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "gcuUFxhxKLa9Dz7IwvvskmO_J0o",
+                    "public_key": "pQECAyYgASFYIGvT4DqaU2fRr0D+1FNNKfpJEYYDKssgCXzXYsCjrg3MIlggDrne4la8AU/OhLvZpWTIEKGNvxpoI72nB2Zub8sBMZM=",
+                    "user_handle": "DLuM4v-WF_z4prtJuUc3YvcB4_k6A0puulVhlRIq6k0",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-a3e55c7b7a1c",
+            "challenge": {
+                "challenge": "871YO5L4NKvmiuVpdd0yq0YtJ8Nf8EHzVab8TUJ08EE",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": null,
+                "allowed_credential_hashes": []
+            },
+            "expectation": {
+                "owner_type": "user"
+            },
+            "response": {
+                "id": "gcuUFxhxKLa9Dz7IwvvskmO_J0o",
+                "rawId": "gcuUFxhxKLa9Dz7IwvvskmO_J0o",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiODcxWU81TDROS3ZtaXVWcGRkMHlxMFl0SjhOZjhFSHpWYWI4VFVKMDhFRSIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAAAQ",
+                    "signature": "MEQCIGF5CWb4h1t910Vb3ja-UfMDG7C36L2Ic09ROIVAWnKnAiBbvjTgqNhmos3igBAIm735mbSvqJFAjETz6flCHKzlVQ",
+                    "userHandle": "DLuM4v-WF_z4prtJuUc3YvcB4_k6A0puulVhlRIq6k0"
+                },
+                "ceremonyId": "ceremony-a3e55c7b7a1c"
+            },
+            "verdict": {
+                "ok": false,
+                "error": "CredentialNotFound",
+                "message": "No matching passkey could be found.",
+                "events": [],
+                "challenge_left": true,
+                "stored": [
+                    {
+                        "sign_count": 5,
+                        "backup_state": false,
+                        "last_used_at": null
+                    }
+                ]
+            }
+        },
+        {
+            "name": "expectation of another owner",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "FLRwyz2538RSqs7oPZnq3JNd6y6Ubqpebme9mLagIV4"
+                },
+                {
+                    "type": "user",
+                    "handle": "rVMT8_9Nc5CFpwj_InJyptF4940pJRIViH_poB9holo"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "bVPS0ofFyVR5sXiYRdCSUjmCw_w",
+                    "public_key": "pQECAyYgASFYIOenF4lOJN+utA1MBwv/KztxoTar/JYwfrGyCPDXlWuTIlggcj3lQoUGTjkaZ7MmCJEV4Ubis8Gn/NZYlmOMKbvpDDY=",
+                    "user_handle": "FLRwyz2538RSqs7oPZnq3JNd6y6Ubqpebme9mLagIV4",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-4aff4759cd3c",
+            "challenge": {
+                "challenge": "6Kk-rwaxtlGDCqnLcGAbpnWzE71EBQBbeyWTqYEuELc",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": null,
+                "allowed_credential_hashes": []
+            },
+            "expectation": {
+                "owner": 1
+            },
+            "response": {
+                "id": "bVPS0ofFyVR5sXiYRdCSUjmCw_w",
+                "rawId": "bVPS0ofFyVR5sXiYRdCSUjmCw_w",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiNktrLXJ3YXh0bEdEQ3FuTGNHQWJwbld6RTcxRUJRQmJleVdUcVlFdUVMYyIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAAAQ",
+                    "signature": "MEQCIDud9Qmggtse_gbjsOITESOfh5IZyWXc1n5WtfmicR-fAiBeBQfCvl2qUw8ZTNyeorSfVtBojHN-B1mfbNyY3acIgQ",
+                    "userHandle": "FLRwyz2538RSqs7oPZnq3JNd6y6Ubqpebme9mLagIV4"
+                },
+                "ceremonyId": "ceremony-4aff4759cd3c"
+            },
+            "verdict": {
+                "ok": false,
+                "error": "CredentialNotFound",
+                "message": "No matching passkey could be found.",
+                "events": [],
+                "challenge_left": true,
+                "stored": [
+                    {
+                        "sign_count": 5,
+                        "backup_state": false,
+                        "last_used_at": null
+                    }
+                ]
+            }
+        },
+        {
+            "name": "wrong client data type",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "-WDWWnoG-zQ2YZgO8xWyIjPcC8nAzm5Ry9YwpMDqiDg"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "j5UKqh67_sx8kblzFSqdSi6p4Zg",
+                    "public_key": "pQECAyYgASFYIC+7kdHi3iSteqp2Y6sZBeucTgMyyM88NqBPuX9xdymVIlggMurv5fdj6kYy2DXU/CKr/lPb+3DFy7ekl6NSkWWT4dw=",
+                    "user_handle": "-WDWWnoG-zQ2YZgO8xWyIjPcC8nAzm5Ry9YwpMDqiDg",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-5d0a20fa448e",
+            "challenge": {
+                "challenge": "CA8KtecMVGdhqyfwogYLIMMhCugVKzaFDlLOjXFqT0k",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": null,
+                "allowed_credential_hashes": []
+            },
+            "expectation": null,
+            "response": {
+                "id": "j5UKqh67_sx8kblzFSqdSi6p4Zg",
+                "rawId": "j5UKqh67_sx8kblzFSqdSi6p4Zg",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uY3JlYXRlIiwiY2hhbGxlbmdlIjoiQ0E4S3RlY01WR2RocXlmd29nWUxJTU1oQ3VnVkt6YUZEbExPalhGcVQwayIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAAAQ",
+                    "signature": "MEUCIC_Yopy0OKYS0IcAzd7l8HCdCxC1x-ZgjUFt0TM8xlURAiEAprvuj0INUIvhCnzyScuL1hrhwdLdkURXmHspje39724",
+                    "userHandle": "-WDWWnoG-zQ2YZgO8xWyIjPcC8nAzm5Ry9YwpMDqiDg"
+                },
+                "ceremonyId": "ceremony-5d0a20fa448e"
+            },
+            "verdict": {
+                "ok": false,
+                "error": "InvalidClientData",
+                "message": "The client data is invalid. (webauthn.get)",
+                "events": [],
+                "challenge_left": true,
+                "stored": [
+                    {
+                        "sign_count": 5,
+                        "backup_state": false,
+                        "last_used_at": null
+                    }
+                ]
+            }
+        },
+        {
+            "name": "no stored challenge",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "bMkzcX1G1G9P6v_y_WB-ropbP2e8g1ZYU0nGyOnu00A"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "nuc83BCudK-osl3SoSiDC_nga7c",
+                    "public_key": "pQECAyYgASFYIMsZreZQ4wiQp7pPXX0INdd5RkyjTeKZsyd7xlqErh9nIlggrqmmIkRmp6oOgLFCie6iyd8pvbJEtZO1yDxzxVDmjOc=",
+                    "user_handle": "bMkzcX1G1G9P6v_y_WB-ropbP2e8g1ZYU0nGyOnu00A",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": null,
+            "challenge": null,
+            "expectation": null,
+            "response": {
+                "id": "nuc83BCudK-osl3SoSiDC_nga7c",
+                "rawId": "nuc83BCudK-osl3SoSiDC_nga7c",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiLW8zdlNsclAxTzhQTmR5U2NXYVVuX2ptNXpKOUV3b09ETk01OVhXdXBadyIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAAAQ",
+                    "signature": "MEQCIFO0I3HnTZXWHfWdzCYtjxwuJpILXcgHrID3sBiwzo-bAiBrxx7h4rq5lrJWWOYsHz5ef0jpSTMUW3r8Zz7IYPmiVA",
+                    "userHandle": "bMkzcX1G1G9P6v_y_WB-ropbP2e8g1ZYU0nGyOnu00A"
+                },
+                "ceremonyId": "ceremony-424220e6eb05"
+            },
+            "verdict": {
+                "ok": false,
+                "error": "ChallengeExpired",
+                "message": "The challenge has expired or was already used.",
+                "events": [],
+                "challenge_left": false,
+                "stored": [
+                    {
+                        "sign_count": 5,
+                        "backup_state": false,
+                        "last_used_at": null
+                    }
+                ]
+            }
+        },
+        {
+            "name": "no ceremony id",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "G8bZKK3Pm2uoHOQf6_pKjvzxum8-CnfoLEZVEjOBRXg"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "UxjU9qiijWgwMAhvBjDaSJ2xq94",
+                    "public_key": "pQECAyYgASFYIGjjY3CL7Zlw6Kjj7oE7s7JHZ2Hr2N19SGwBCLbXniKdIlggKFV3GeRS2MnbzpqIj6rA9a+w8geGHDWAkCEiWQKMvAo=",
+                    "user_handle": "G8bZKK3Pm2uoHOQf6_pKjvzxum8-CnfoLEZVEjOBRXg",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-1a5aeac34af9",
+            "challenge": {
+                "challenge": "TIpKHLhWR9ue_WaO6fxllnbHlZ7vf2K3ChTaeHbZyas",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": null,
+                "allowed_credential_hashes": []
+            },
+            "expectation": null,
+            "response": {
+                "id": "UxjU9qiijWgwMAhvBjDaSJ2xq94",
+                "rawId": "UxjU9qiijWgwMAhvBjDaSJ2xq94",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiVElwS0hMaFdSOXVlX1dhTzZmeGxsbmJIbFo3dmYySzNDaFRhZUhiWnlhcyIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAAAQ",
+                    "signature": "MEYCIQCd4optyIq1YqjAj85nZg8PGcraQXO5f_3LObuH7PAqWgIhAM1OAMurfwZR18PRVTb0G1DAr2ghyYI-h_klbEuuYLgT",
+                    "userHandle": "G8bZKK3Pm2uoHOQf6_pKjvzxum8-CnfoLEZVEjOBRXg"
+                }
+            },
+            "verdict": {
+                "ok": false,
+                "error": "ChallengeExpired",
+                "message": "The challenge has expired or was already used.",
+                "events": [],
+                "challenge_left": true,
+                "stored": [
+                    {
+                        "sign_count": 5,
+                        "backup_state": false,
+                        "last_used_at": null
+                    }
+                ]
+            }
+        },
+        {
+            "name": "registration challenge",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "tB3mqNOVtDhz-gplOeb_e074BCysPkuZbsHM2Jg33fE"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "ZiWjABIlMsNx78Ls85ANaq3rfto",
+                    "public_key": "pQECAyYgASFYIBrQzE0A4XQFFyYwBpQ+3LPNsw2odv9epHZR6AW8vqb9IlggC4Ge28IsCm32YCbgVZFFaxafARf10nrNjdtNgUPg21E=",
+                    "user_handle": "tB3mqNOVtDhz-gplOeb_e074BCysPkuZbsHM2Jg33fE",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-e9b663580387",
+            "challenge": {
+                "challenge": "L9eJUQKfbyyG4jGyE_ivnDNdmNhdYiZDB2ban7xuPhE",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "registration",
+                "user_handle": null,
+                "allowed_credential_hashes": []
+            },
+            "expectation": null,
+            "response": {
+                "id": "ZiWjABIlMsNx78Ls85ANaq3rfto",
+                "rawId": "ZiWjABIlMsNx78Ls85ANaq3rfto",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiTDllSlVRS2ZieXlHNGpHeUVfaXZuRE5kbU5oZFlpWkRCMmJhbjd4dVBoRSIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAAAQ",
+                    "signature": "MEUCIGXFoSfxXaI8kn5BnJ369P8p_7leaN9b2QTEJxeHhiJ8AiEA4S3bdEveos7fDn-fr9V9LHrgnUlqlSvi_ck8Vu6ebA0",
+                    "userHandle": "tB3mqNOVtDhz-gplOeb_e074BCysPkuZbsHM2Jg33fE"
+                },
+                "ceremonyId": "ceremony-e9b663580387"
+            },
+            "verdict": {
+                "ok": false,
+                "error": "ChallengeMismatch",
+                "message": "The challenge was issued for a different ceremony type.",
+                "events": [],
+                "challenge_left": false,
+                "stored": [
+                    {
+                        "sign_count": 5,
+                        "backup_state": false,
+                        "last_used_at": null
+                    }
+                ]
+            }
+        },
+        {
+            "name": "challenge mismatch",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "hGBIUJgQBRX-7cDaV7zNEWLvl2oLVL7Zs_bqy5YK2OE"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "2p8aha1CrFRgVUci4r6W9_z9vsE",
+                    "public_key": "pQECAyYgASFYIIgavmXcQFkDNX8gMWpwp3Gi/mdQs6Lbrgye4SX/Agq/IlggnfDd6NIeIr6AmtvKKWi6rQXkypdBPWlly1aU54ZHdYI=",
+                    "user_handle": "hGBIUJgQBRX-7cDaV7zNEWLvl2oLVL7Zs_bqy5YK2OE",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-fcdbdf612f27",
+            "challenge": {
+                "challenge": "Mf-v8nEg8uDRfIhEDcjhg9tJ1JHPJ6y42A91Dp_c7EQ",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": null,
+                "allowed_credential_hashes": []
+            },
+            "expectation": null,
+            "response": {
+                "id": "2p8aha1CrFRgVUci4r6W9_z9vsE",
+                "rawId": "2p8aha1CrFRgVUci4r6W9_z9vsE",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiN3VMUWxUM0tYcTR0MnJrUXl6eUJDRENtX2hfQzROTG4wR2pncEdwWHNhMCIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAAAQ",
+                    "signature": "MEQCIGgV1iNikLcS8_h2uIJabw2OfQmwZD8WCHe7Y25TMBiwAiBdR8Jk3LzKDgKSzuv2O2An3C4RcE63HgUInpNsBkGKcw",
+                    "userHandle": "hGBIUJgQBRX-7cDaV7zNEWLvl2oLVL7Zs_bqy5YK2OE"
+                },
+                "ceremonyId": "ceremony-fcdbdf612f27"
+            },
+            "verdict": {
+                "ok": false,
+                "error": "ChallengeMismatch",
+                "message": "The challenge does not match the one issued for this ceremony.",
+                "events": [],
+                "challenge_left": false,
+                "stored": [
+                    {
+                        "sign_count": 5,
+                        "backup_state": false,
+                        "last_used_at": null
+                    }
+                ]
+            }
+        },
+        {
+            "name": "discoverable without a user handle",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "VSzs7_NsOJuUFeRhDbu3jLZaJkC1pIADoDDt9noLvUY"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "GbpTCKOHYuQUU8sBkGHK4Qr-rfY",
+                    "public_key": "pQECAyYgASFYILEbqpuzB+i5QZoAPPSkEgDY1SJ1YfUbM/11xMEAbiHrIlggaQKiSyW5KSE88PvsayD8H8bxNmttnFtWPRv90J6ry4Q=",
+                    "user_handle": "VSzs7_NsOJuUFeRhDbu3jLZaJkC1pIADoDDt9noLvUY",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-35cee719f498",
+            "challenge": {
+                "challenge": "thDGEs3KcndQdohWzZ7qI8h21T36eP7wLJux3PsDJhQ",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": null,
+                "allowed_credential_hashes": []
+            },
+            "expectation": null,
+            "response": {
+                "id": "GbpTCKOHYuQUU8sBkGHK4Qr-rfY",
+                "rawId": "GbpTCKOHYuQUU8sBkGHK4Qr-rfY",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoidGhER0VzM0tjbmRRZG9oV3paN3FJOGgyMVQzNmVQN3dMSnV4M1BzREpoUSIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAAAQ",
+                    "signature": "MEUCIHJoA1ihIPL-4IEjVi5dgaa4UrpmZBp8DW0aixIFxxngAiEA_TYzGV5G-lDbi8Mr89A1raI8Abv3zaS8rX3rlAEgWkU"
+                },
+                "ceremonyId": "ceremony-35cee719f498"
+            },
+            "verdict": {
+                "ok": false,
+                "error": "CredentialNotFound",
+                "message": "No matching passkey could be found.",
+                "events": [],
+                "challenge_left": false,
+                "stored": [
+                    {
+                        "sign_count": 5,
+                        "backup_state": false,
+                        "last_used_at": null
+                    }
+                ]
+            }
+        },
+        {
+            "name": "bound to another user",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "YlU2owcINoJl8-feub9Sfyur0MSGhqNzyEzvWi7imnY"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "1Wn76jMdORsz0cgDE49FmJTJjB4",
+                    "public_key": "pQECAyYgASFYIL6cszmQeiSFG4JXduyZk2qT+KIA0hrNvORluHh+1D+IIlggVISYBz6+e9rv9aNl98qQBUAiv85ES/ZmOettAFr5QqI=",
+                    "user_handle": "YlU2owcINoJl8-feub9Sfyur0MSGhqNzyEzvWi7imnY",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-b3a6502798f8",
+            "challenge": {
+                "challenge": "QC8iy8wbqpfXQMRIyctnqagH8csMG2vNyXDzEiDIt6o",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": "Fq5a1GkT2O_f0PimHoW8ZEsybQOcz02qeQ7u2XjvPvY",
+                "allowed_credential_hashes": [
+                    "46bdbd8ff15923e33f2277eef91fce9bc8d7ee902a47d940b88ded392d431c43"
+                ]
+            },
+            "expectation": null,
+            "response": {
+                "id": "1Wn76jMdORsz0cgDE49FmJTJjB4",
+                "rawId": "1Wn76jMdORsz0cgDE49FmJTJjB4",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiUUM4aXk4d2JxcGZYUU1SSXljdG5xYWdIOGNzTUcydk55WER6RWlESXQ2byIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAAAQ",
+                    "signature": "MEQCIGgUW_owL6dWDFyy9WVtMGdRPpOS2iIb2Lyy2ReZz_bTAiA-8erN7aUP4IcKwCgfbX4sEPecdcwyZZHZr4XgZQYdjw"
+                },
+                "ceremonyId": "ceremony-b3a6502798f8"
+            },
+            "verdict": {
+                "ok": false,
+                "error": "CredentialNotFound",
+                "message": "No matching passkey could be found.",
+                "events": [],
+                "challenge_left": false,
+                "stored": [
+                    {
+                        "sign_count": 5,
+                        "backup_state": false,
+                        "last_used_at": null
+                    }
+                ]
+            }
+        },
+        {
+            "name": "not in allowCredentials",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "JfLNiheAFClbfT-3nrqgALcXxkJ57H4ioRHqtgONcEM"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "rVt0PIhBCXdRvQkRzw81fGNTJKg",
+                    "public_key": "pQECAyYgASFYIO5Ape82gkZW//KyAz3ysrtfTpqTzkXPc61Nx0dpa2kmIlggYTOOVeIZt+tddzC0KC4iWH22myK+EyWJne5GsTM3lV4=",
+                    "user_handle": "JfLNiheAFClbfT-3nrqgALcXxkJ57H4ioRHqtgONcEM",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-c1ceaa22ab07",
+            "challenge": {
+                "challenge": "jkffUlLdHzOcrdmuMDYMmsXsg6cerchKArgZH9ekEpE",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": "JfLNiheAFClbfT-3nrqgALcXxkJ57H4ioRHqtgONcEM",
+                "allowed_credential_hashes": [
+                    "51396f93c708825fec8f246de98b7f30b52b28509df753a2dae548c5f842bb7f"
+                ]
+            },
+            "expectation": null,
+            "response": {
+                "id": "rVt0PIhBCXdRvQkRzw81fGNTJKg",
+                "rawId": "rVt0PIhBCXdRvQkRzw81fGNTJKg",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiamtmZlVsTGRIek9jcmRtdU1EWU1tc1hzZzZjZXJjaEtBcmdaSDlla0VwRSIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAAAQ",
+                    "signature": "MEUCIF5HXG0MkT1XQZcggM9lRkRgyx0tZQORSTMysFrqPnwFAiEAuMZkewt6qe4gjTXc0EbWSV_p0L0umg3uRSKVuG5e5So"
+                },
+                "ceremonyId": "ceremony-c1ceaa22ab07"
+            },
+            "verdict": {
+                "ok": false,
+                "error": "CredentialNotFound",
+                "message": "No matching passkey could be found.",
+                "events": [],
+                "challenge_left": false,
+                "stored": [
+                    {
+                        "sign_count": 5,
+                        "backup_state": false,
+                        "last_used_at": null
+                    }
+                ]
+            }
+        },
+        {
+            "name": "origin mismatch",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "HOZXMkN7G7o3AdaqxAbebsD_Gha9DV36bJXwA_w6NZA"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "BHWoKpci6q11J2t1hQLC3TXXsw8",
+                    "public_key": "pQECAyYgASFYIGEnDoUdDOwp9QylVk8Qo3ReyD4Im6Wtn6yc02BU9YH6IlggRqOZNyMEtM9imvdmJFjnmeAEN8ATQyma4mf8tVlYUyA=",
+                    "user_handle": "HOZXMkN7G7o3AdaqxAbebsD_Gha9DV36bJXwA_w6NZA",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-ec221118b40d",
+            "challenge": {
+                "challenge": "UBjxdlf5hk474GraQFDSeR9GWp-8GdkbrEaq0AweTrA",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": null,
+                "allowed_credential_hashes": []
+            },
+            "expectation": null,
+            "response": {
+                "id": "BHWoKpci6q11J2t1hQLC3TXXsw8",
+                "rawId": "BHWoKpci6q11J2t1hQLC3TXXsw8",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiVUJqeGRsZjVoazQ3NEdyYVFGRFNlUjlHV3AtOEdka2JyRWFxMEF3ZVRyQSIsIm9yaWdpbiI6Imh0dHBzOlwvXC9ldmlsLmV4YW1wbGUiLCJjcm9zc09yaWdpbiI6ZmFsc2V9",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAAAQ",
+                    "signature": "MEUCIQDHqiS-KRkQDe7uZW7HmBY1voZcPhDnKjVh1Cp3ZbmpdgIgT7vY_SFxAiFLs_Vz63m4rTSPMGRKGCr1ZblRi3CcC60",
+                    "userHandle": "HOZXMkN7G7o3AdaqxAbebsD_Gha9DV36bJXwA_w6NZA"
+                },
+                "ceremonyId": "ceremony-ec221118b40d"
+            },
+            "verdict": {
+                "ok": false,
+                "error": "OriginMismatch",
+                "message": "The ceremony origin is not allowed.",
+                "events": [],
+                "challenge_left": false,
+                "stored": [
+                    {
+                        "sign_count": 5,
+                        "backup_state": false,
+                        "last_used_at": null
+                    }
+                ]
+            }
+        },
+        {
+            "name": "cross origin refused",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "y28gSoZRJ4iqsUDCuykbVklKXibf3lOX23phH0fHUZU"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "Wqlqr7IzlAlgOb6EcjGX0Y563dE",
+                    "public_key": "pQECAyYgASFYINWotXGFT1hyVA2dL8M3aTzV+Q/9fJSxhfzG3mHUhkaDIlgg/WiC9BCSBhB4AjfNIDUC8iL3/A7yq9sreC0CBSRrs9Q=",
+                    "user_handle": "y28gSoZRJ4iqsUDCuykbVklKXibf3lOX23phH0fHUZU",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-5c6fdf18cd36",
+            "challenge": {
+                "challenge": "iImeK3LZSCxL3VYnUwKjkoLMXr4Z4KcTTCRKHEk7c94",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": null,
+                "allowed_credential_hashes": []
+            },
+            "expectation": null,
+            "response": {
+                "id": "Wqlqr7IzlAlgOb6EcjGX0Y563dE",
+                "rawId": "Wqlqr7IzlAlgOb6EcjGX0Y563dE",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiaUltZUszTFpTQ3hMM1ZZblV3S2prb0xNWHI0WjRLY1RUQ1JLSEVrN2M5NCIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjp0cnVlfQ",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAABg",
+                    "signature": "MEYCIQDQ-ekt2Q_2gfBRVA5i8gLuNYCswOkaaS22kFgvzB1q8QIhAJzzAe7NuOU-8MslpQb7oUgXNDRnFWA8efZnW7kfXuKM",
+                    "userHandle": "y28gSoZRJ4iqsUDCuykbVklKXibf3lOX23phH0fHUZU"
+                },
+                "ceremonyId": "ceremony-5c6fdf18cd36"
+            },
+            "verdict": {
+                "ok": false,
+                "error": "OriginMismatch",
+                "message": "Cross-origin ceremonies are not permitted.",
+                "events": [],
+                "challenge_left": false,
+                "stored": [
+                    {
+                        "sign_count": 5,
+                        "backup_state": false,
+                        "last_used_at": null
+                    }
+                ]
+            }
+        },
+        {
+            "name": "cross origin allowed",
+            "now": "2026-12-04T23:10:46Z",
+            "config": {
+                "allow_cross_origin": true
+            },
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "7CpvLZSw7c9gjl6PICyHUnsjQgSmCggeZfbk2bfMZq0"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "TiAViB2a4DciaMud9s9fh-o12O8",
+                    "public_key": "pQECAyYgASFYIHcusZw+5amPkSvcBDm+VsAh5KBaMpVizTWIkcS2q+IlIlgg6297tYpvmkKtXW9QBTfzV7tZMhb0A3oHGbLKpzhU8aM=",
+                    "user_handle": "7CpvLZSw7c9gjl6PICyHUnsjQgSmCggeZfbk2bfMZq0",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-d979a8af41a2",
+            "challenge": {
+                "challenge": "GZ9v_4hdR1eqx5QLTtxn8Dgqq1QCnAaS2DJJ5tjm_Is",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": null,
+                "allowed_credential_hashes": []
+            },
+            "expectation": null,
+            "response": {
+                "id": "TiAViB2a4DciaMud9s9fh-o12O8",
+                "rawId": "TiAViB2a4DciaMud9s9fh-o12O8",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiR1o5dl80aGRSMWVxeDVRTFR0eG44RGdxcTFRQ25BYVMyREpKNXRqbV9JcyIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjp0cnVlfQ",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAABg",
+                    "signature": "MEUCIAGKQNEofpksroiHFP-MGkFZ5vaqh16xfiWGoP0UPM06AiEAyPov8GyXrf2IFW3UZl88RYUWFvr538pu3Fy3R0LCYAs",
+                    "userHandle": "7CpvLZSw7c9gjl6PICyHUnsjQgSmCggeZfbk2bfMZq0"
+                },
+                "ceremonyId": "ceremony-d979a8af41a2"
+            },
+            "verdict": {
+                "ok": true,
+                "passkey": 0,
+                "events": [
+                    {
+                        "event": "PasskeyAuthenticated"
+                    }
+                ],
+                "challenge_left": false,
+                "stored": [
+                    {
+                        "sign_count": 6,
+                        "backup_state": false,
+                        "last_used_at": "2026-12-04T23:10:46Z"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "rp id mismatch",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "d6ULmvf_XFWeM06bVVXWEV1W5IZtg_C21rtEXYXXUZs"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "x1uhesHbnZwFueSdxwW56sT9skA",
+                    "public_key": "pQECAyYgASFYIO4/OPzg2FvcnVzOLuOHsqYPzevEHCKNuhxLXtaz7fHGIlggjTsggCQS5gWPPw9T2z0lXk2E4F2fBEwUlJD59qwIHPw=",
+                    "user_handle": "d6ULmvf_XFWeM06bVVXWEV1W5IZtg_C21rtEXYXXUZs",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-61e98eae12d0",
+            "challenge": {
+                "challenge": "22yWrSrwQcakZZ3xDtUqI6Cp25k5sPdH4qbS5vez9to",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": null,
+                "allowed_credential_hashes": []
+            },
+            "expectation": null,
+            "response": {
+                "id": "x1uhesHbnZwFueSdxwW56sT9skA",
+                "rawId": "x1uhesHbnZwFueSdxwW56sT9skA",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiMjJ5V3JTcndRY2FrWlozeER0VXFJNkNwMjVrNXNQZEg0cWJTNXZlejl0byIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "nBgN4M1pnueIl8R8_bPn7h11kG4xt3RqR0fepTaQmDcFAAAAAQ",
+                    "signature": "MEQCID-YqaPmbFKan0CMAPrwHy6V4Xof17OsuRMlvPfw3RSXAiB9Tv74AJbXRYEB3XcAmoe7SipZD-TXAw0OhwYbjglvsQ",
+                    "userHandle": "d6ULmvf_XFWeM06bVVXWEV1W5IZtg_C21rtEXYXXUZs"
+                },
+                "ceremonyId": "ceremony-61e98eae12d0"
+            },
+            "verdict": {
+                "ok": false,
+                "error": "RpIdMismatch",
+                "message": "The relying party identifier hash does not match.",
+                "events": [],
+                "challenge_left": false,
+                "stored": [
+                    {
+                        "sign_count": 5,
+                        "backup_state": false,
+                        "last_used_at": null
+                    }
+                ]
+            }
+        },
+        {
+            "name": "no user presence",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "a9L52UunCoPP6q2e8a9uVaqhMp5HwpOo6HW3PHLUIwQ"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "MY-UIHP09-c0EQvlAcksqAbaDcY",
+                    "public_key": "pQECAyYgASFYIFocLXi/a+VAVg5fDkCN1TfYkwM7/882bipNz4r1PEjMIlggcVJJ1MkITux5AojcFafO99FJMWi73nWqeizrrFritDc=",
+                    "user_handle": "a9L52UunCoPP6q2e8a9uVaqhMp5HwpOo6HW3PHLUIwQ",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-23490b3fed0c",
+            "challenge": {
+                "challenge": "wNFOJoI9qDYYUWW2sxiNgNvSSr8oyUWpPFm_35fgGr4",
+                "user_verification": "discouraged",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": null,
+                "allowed_credential_hashes": []
+            },
+            "expectation": null,
+            "response": {
+                "id": "MY-UIHP09-c0EQvlAcksqAbaDcY",
+                "rawId": "MY-UIHP09-c0EQvlAcksqAbaDcY",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoid05GT0pvSTlxRFlZVVdXMnN4aU5nTnZTU3I4b3lVV3BQRm1fMzVmZ0dyNCIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcEAAAAAQ",
+                    "signature": "MEUCIQCURINahiEqnf9LjNpx1ut1CJ0y3fTgvzU-q-Ci-kukvwIgQhmxyQRVm0z5Ng-D_S8GMVPyMwhuWr7VInSP8CmXwQE",
+                    "userHandle": "a9L52UunCoPP6q2e8a9uVaqhMp5HwpOo6HW3PHLUIwQ"
+                },
+                "ceremonyId": "ceremony-23490b3fed0c"
+            },
+            "verdict": {
+                "ok": false,
+                "error": "InvalidAuthenticatorData",
+                "message": "The authenticator did not assert user presence.",
+                "events": [],
+                "challenge_left": false,
+                "stored": [
+                    {
+                        "sign_count": 5,
+                        "backup_state": false,
+                        "last_used_at": null
+                    }
+                ]
+            }
+        },
+        {
+            "name": "uv required, presence only",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "mv-qcoLmieZ3c3JNdi-UOydugFiIBV4L6LbLxbLFN5U"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "wabXK0MCsaHig8-tme1d9yss0BM",
+                    "public_key": "pQECAyYgASFYIBybIKNoMg/eE0Oi9d6wSN5X75R/KoV82LC4JHEBExcCIlggDf7muELJVRqEuf333AAcSvLoX4QrCO7ViF82j5kE6yw=",
+                    "user_handle": "mv-qcoLmieZ3c3JNdi-UOydugFiIBV4L6LbLxbLFN5U",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-ddebfcadee3e",
+            "challenge": {
+                "challenge": "zfgdi41qt6MuMESuHDgrPN3_Qt6L3EcWLwG3sH4DiXk",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": null,
+                "allowed_credential_hashes": []
+            },
+            "expectation": null,
+            "response": {
+                "id": "wabXK0MCsaHig8-tme1d9yss0BM",
+                "rawId": "wabXK0MCsaHig8-tme1d9yss0BM",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiemZnZGk0MXF0Nk11TUVTdUhEZ3JQTjNfUXQ2TDNFY1dMd0czc0g0RGlYayIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcBAAAAAQ",
+                    "signature": "MEYCIQCpUAMQYzA7eqWOFbNi6uHEze_HrGSnTLPYAPI9pLEtLQIhAKV97Nck7KxvxKhZVfqqYfHXPIQgAFdhxqvHiupfsNTX",
+                    "userHandle": "mv-qcoLmieZ3c3JNdi-UOydugFiIBV4L6LbLxbLFN5U"
+                },
+                "ceremonyId": "ceremony-ddebfcadee3e"
+            },
+            "verdict": {
+                "ok": false,
+                "error": "UserVerificationRequired",
+                "message": "User verification was required but not performed.",
+                "events": [],
+                "challenge_left": false,
+                "stored": [
+                    {
+                        "sign_count": 5,
+                        "backup_state": false,
+                        "last_used_at": null
+                    }
+                ]
+            }
+        },
+        {
+            "name": "backup state without eligibility",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "ts33bErQ6lZ9teSlTo2JvyBciROE_vk-XJCijwEvP64"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "5WSh9gHWSf2yAcwzeBoQ9XdnugI",
+                    "public_key": "pQECAyYgASFYINLBzwfgSHfajNhbeM4U5tjDOsFHflOrVW/HTTjtmAbyIlggcZQ/CCFNJfaOUkBb283coVAmClDPEA3TzCy+FaROD9M=",
+                    "user_handle": "ts33bErQ6lZ9teSlTo2JvyBciROE_vk-XJCijwEvP64",
+                    "sign_count": 5,
+                    "backup_eligible": true,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-ce947d912056",
+            "challenge": {
+                "challenge": "pNTJU4SN_ziwzSEnTxo0meKwn2qUD5PGH917zKg3saw",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": null,
+                "allowed_credential_hashes": []
+            },
+            "expectation": null,
+            "response": {
+                "id": "5WSh9gHWSf2yAcwzeBoQ9XdnugI",
+                "rawId": "5WSh9gHWSf2yAcwzeBoQ9XdnugI",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoicE5USlU0U05feml3elNFblR4bzBtZUt3bjJxVUQ1UEdIOTE3ektnM3NhdyIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcVAAAAAQ",
+                    "signature": "MEYCIQDkTuyDS5RertVm4ZD2s1WDtlt9hKTpzHWRiAOVsKJf9wIhAMYq4R_nPX6gtnv6Oa_Djx4lZfsr2d0EoFXkxC0DsW8g",
+                    "userHandle": "ts33bErQ6lZ9teSlTo2JvyBciROE_vk-XJCijwEvP64"
+                },
+                "ceremonyId": "ceremony-ce947d912056"
+            },
+            "verdict": {
+                "ok": false,
+                "error": "InvalidAuthenticatorData",
+                "message": "The credential backup-state flags are inconsistent.",
+                "events": [],
+                "challenge_left": false,
+                "stored": [
+                    {
+                        "sign_count": 5,
+                        "backup_state": false,
+                        "last_used_at": null
+                    }
+                ]
+            }
+        },
+        {
+            "name": "backup eligibility changed",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "5N1H79WwQyL4DhWKYee7LLPBxpGFPAyZsc_VkjW6fDM"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "q-2tl46GH1KI6Acs5PeFkkeSdbc",
+                    "public_key": "pQECAyYgASFYIGi1YPImHjFEzK+Xzd8AM2vOTWdSd5sgAB6tIM8zmwQYIlggXQrtnT4xPOTdRGCaayMMiJyZX9wbkc9syBfosEdNwf0=",
+                    "user_handle": "5N1H79WwQyL4DhWKYee7LLPBxpGFPAyZsc_VkjW6fDM",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-bdb5ca7efb86",
+            "challenge": {
+                "challenge": "YRarE9TWodcBZJLXxN6sasmMVlNI2jNK3WvkJDz5Cv8",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": null,
+                "allowed_credential_hashes": []
+            },
+            "expectation": null,
+            "response": {
+                "id": "q-2tl46GH1KI6Acs5PeFkkeSdbc",
+                "rawId": "q-2tl46GH1KI6Acs5PeFkkeSdbc",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiWVJhckU5VFdvZGNCWkpMWHhONnNhc21NVmxOSTJqTkszV3ZrSkR6NUN2OCIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcNAAAABg",
+                    "signature": "MEUCIQCDN_ArmeQU3wTOSqHnHAmuTeVNTIMNqtFxLTG-Y7C3vQIgaZTOQi8v8yCFajNHZTC8s8PJF9Mcg5wqFGg9sBHceIA",
+                    "userHandle": "5N1H79WwQyL4DhWKYee7LLPBxpGFPAyZsc_VkjW6fDM"
+                },
+                "ceremonyId": "ceremony-bdb5ca7efb86"
+            },
+            "verdict": {
+                "ok": false,
+                "error": "InvalidAuthenticatorData",
+                "message": "The authenticator reported a different backup eligibility (BE flag) than the credential was registered with; a credential's backup eligibility never changes.",
+                "events": [],
+                "challenge_left": false,
+                "stored": [
+                    {
+                        "sign_count": 5,
+                        "backup_state": false,
+                        "last_used_at": null
+                    }
+                ]
+            }
+        },
+        {
+            "name": "tampered signature",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "HTOJILQE-ohgFfTEuxmx362nYz51XSBv5lFPwJMapDo"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "UtPRikHhMzMu0MviD4Yq445tE6A",
+                    "public_key": "pQECAyYgASFYIBsuffKIVn4GjeldUQC1t0MaM/JvIs9TnqOP8JI/rxI7Ilgg/bhgFmjLmJnTxoC8cmuA6NDM9m5Z7yG5V97kGanCjAI=",
+                    "user_handle": "HTOJILQE-ohgFfTEuxmx362nYz51XSBv5lFPwJMapDo",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-a0026cd3190b",
+            "challenge": {
+                "challenge": "Vskf10EaCWdxKwNPIxRwoJHFpzmZCrc6FU8pgaz4ny8",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": null,
+                "allowed_credential_hashes": []
+            },
+            "expectation": null,
+            "response": {
+                "id": "UtPRikHhMzMu0MviD4Yq445tE6A",
+                "rawId": "UtPRikHhMzMu0MviD4Yq445tE6A",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiVnNrZjEwRWFDV2R4S3dOUEl4UndvSkhGcHptWkNyYzZGVThwZ2F6NG55OCIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAABg",
+                    "signature": "MEUCIQCh9GQFgcH74HO_wvHNF7ZNGyCHVYeA57YKg2QJusRQNQIgJ5I3pbPwhDgomlet8APYa8SOGejmZKYWCFSVaWhEDAA",
+                    "userHandle": "HTOJILQE-ohgFfTEuxmx362nYz51XSBv5lFPwJMapDo"
+                },
+                "ceremonyId": "ceremony-a0026cd3190b"
+            },
+            "verdict": {
+                "ok": false,
+                "error": "SignatureInvalid",
+                "message": "The signature could not be verified.",
+                "events": [],
+                "challenge_left": false,
+                "stored": [
+                    {
+                        "sign_count": 5,
+                        "backup_state": false,
+                        "last_used_at": null
+                    }
+                ]
+            }
+        },
+        {
+            "name": "tampered signed data",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "F8uoPyhUZWuqyk8ZKWzOod6FXaUtm0bR3mRDoKVXCP0"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "lSfdRgLmZ_qlNbsAxBYeTLq0EKk",
+                    "public_key": "pQECAyYgASFYIMinj0cqo7vfGPdrctKGl2ew9amxzYS1wRRM+7anGDn0Ilggns/fIbigEVmzxD5HxY9JMeyu/Rd1Qd9UqllMZOXugmE=",
+                    "user_handle": "F8uoPyhUZWuqyk8ZKWzOod6FXaUtm0bR3mRDoKVXCP0",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-90144e73b5a3",
+            "challenge": {
+                "challenge": "O6j_Zfr3arIa4vjS7UaJpaihWtgrO4weY28EXcPQ1E8",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": null,
+                "allowed_credential_hashes": []
+            },
+            "expectation": null,
+            "response": {
+                "id": "lSfdRgLmZ_qlNbsAxBYeTLq0EKk",
+                "rawId": "lSfdRgLmZ_qlNbsAxBYeTLq0EKk",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiTzZqX1pmcjNhcklhNHZqUzdVYUpwYWloV3Rnck80d2VZMjhFWGNQUTFFOCIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAABg",
+                    "signature": "MEUCIQCb4tj0zrtRuoNW7YM07e4kCzGWeGTKo7Gw5DPaIUiTjwIgYhci0H6R67pvhwCuFhw52x8PQBG5DZrw2qmKY_1bgfE",
+                    "userHandle": "F8uoPyhUZWuqyk8ZKWzOod6FXaUtm0bR3mRDoKVXCP0"
+                },
+                "ceremonyId": "ceremony-90144e73b5a3"
+            },
+            "verdict": {
+                "ok": false,
+                "error": "SignatureInvalid",
+                "message": "The signature could not be verified.",
+                "events": [],
+                "challenge_left": false,
+                "stored": [
+                    {
+                        "sign_count": 5,
+                        "backup_state": false,
+                        "last_used_at": null
+                    }
+                ]
+            }
+        },
+        {
+            "name": "tampered rs256 signature",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "34fMDq4lAXJ2DZYvmzjuiXXOaMIFgJSL3alPWRGVjQ8"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "QB0Mn33usl-nNtiD7yBjDvxIq6s",
+                    "public_key": "pAEDAzkBACBZAQC7pBz4yY1TzZLjd0pGLPXtDFSwrxEhPr0vreRAjujnvn1u7VzJr+Y3lfnq7P8IilbCUHw3Bg7dZ6OSIUbQBS0Yj+aEnb95kJlj5OygKcocIuHM7itTfymL2TPhR/Ic3CVpcR4936LMJbDy0Rtr4Rt0X6Wh5MauD8NlDTERtiCtSSjoEalClctCBK1wYb0JJCJ6vUDjJysiXesjfk8Ux7SQTWwpVv6imlVVd8ngcy5+UY2MVJf5aLSYY2f65Xo3CBPH+hLddzl3XvXgNlpqheASmdhNzqF0ndFTDfa6z977FGzVndbUGng6Dz8zomNHJwBp9TSlXI2zEHx867QFapKRIUMBAAE=",
+                    "user_handle": "34fMDq4lAXJ2DZYvmzjuiXXOaMIFgJSL3alPWRGVjQ8",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-7fb4f00c4fee",
+            "challenge": {
+                "challenge": "OfAA_nNpfBpKjldBNpVZyExmi4zSQmxLKxoVsqdVI_c",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": null,
+                "allowed_credential_hashes": []
+            },
+            "expectation": null,
+            "response": {
+                "id": "QB0Mn33usl-nNtiD7yBjDvxIq6s",
+                "rawId": "QB0Mn33usl-nNtiD7yBjDvxIq6s",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiT2ZBQV9uTnBmQnBLamxkQk5wVlp5RXhtaTR6U1FteExLeG9Wc3FkVklfYyIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAABg",
+                    "signature": "F2Hb1DD3KvkymHmQIcsoSlsJkvOJm8q8DDEdsGyBMIeb8uuKwEkM8hLYiCJol7RzuQTFdzS1DByvUIrvnCoX_Y50enYZZ-TWkxycdbYgfrNU0enK0GfCgijzRC_XJpAQTzr52P8hjXjBQBtapQGS4STwxLB7h6kqMiIe4kUsPgFcrUWMnqt3oL_nw0-FMI_sz7qoosEm5DS5K372Sbx6Y5muS3EnzxS1LBoE0DGgfo4RV1AEWNCYCxEAzX2_8cIoBqqArxK8ILYV7RC06zWeyQwb1VjGWZaIXT9wN4EKK0bNLMnU79nxSGRJRVTBAP2VmVtDDZaHKFG6ZSsVE5zvAA",
+                    "userHandle": "34fMDq4lAXJ2DZYvmzjuiXXOaMIFgJSL3alPWRGVjQ8"
+                },
+                "ceremonyId": "ceremony-7fb4f00c4fee"
+            },
+            "verdict": {
+                "ok": false,
+                "error": "SignatureInvalid",
+                "message": "The signature could not be verified.",
+                "events": [],
+                "challenge_left": false,
+                "stored": [
+                    {
+                        "sign_count": 5,
+                        "backup_state": false,
+                        "last_used_at": null
+                    }
+                ]
+            }
+        },
+        {
+            "name": "raw ecdsa signature",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "S6ULbJqw2KHYxEOQJF3NNcOe07ro5Z63-wpRSP2k0gc"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "n6tHpjrNw0aSCfaStInjU9hKc8E",
+                    "public_key": "pQECAyYgASFYIPcUktTAZMjFwYOuDLlUfEHOKk2ctA9om7OKusXe4Qg9IlggMcFc97ZSh3Iwc4q9k7YY3wm6RE/OvRH45dffeSr9lMw=",
+                    "user_handle": "S6ULbJqw2KHYxEOQJF3NNcOe07ro5Z63-wpRSP2k0gc",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-1391140dc618",
+            "challenge": {
+                "challenge": "KnEzrSBHe6JDwvlTYfwTbZcDaTv2Q6VfiJxxoZo5IBs",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": null,
+                "allowed_credential_hashes": []
+            },
+            "expectation": null,
+            "response": {
+                "id": "n6tHpjrNw0aSCfaStInjU9hKc8E",
+                "rawId": "n6tHpjrNw0aSCfaStInjU9hKc8E",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiS25FenJTQkhlNkpEd3ZsVFlmd1RiWmNEYVR2MlE2VmZpSnh4b1pvNUlCcyIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAABg",
+                    "signature": "0_ZVqLl0Q7-B55sZQbDzWh7yhjGsbprnl0zaAMP-V8_5LQa29sQAKyoAn-wIxu4Ngk58qO5XILrInW3Rj1ZsCw",
+                    "userHandle": "S6ULbJqw2KHYxEOQJF3NNcOe07ro5Z63-wpRSP2k0gc"
+                },
+                "ceremonyId": "ceremony-1391140dc618"
+            },
+            "verdict": {
+                "ok": true,
+                "passkey": 0,
+                "events": [
+                    {
+                        "event": "PasskeyAuthenticated"
+                    }
+                ],
+                "challenge_left": false,
+                "stored": [
+                    {
+                        "sign_count": 6,
+                        "backup_state": false,
+                        "last_used_at": "2026-12-04T23:10:46Z"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "garbage signature",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "qF5EGLSvuOP7JnXPeog0YVBCVQ5Ty4MtR3xCdLlS1wo"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "ZkSEQce6PrT4su4LYlDrSNduj5k",
+                    "public_key": "pQECAyYgASFYIPgOjLbpRCzKwFp0+ZurOc9zU8bf8if5ViVy6w0khLMRIlgghBQmdQPJqB9OjG7UWP51nJouO7y/zIxoRHZ3VioJPh4=",
+                    "user_handle": "qF5EGLSvuOP7JnXPeog0YVBCVQ5Ty4MtR3xCdLlS1wo",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-5eab11744b96",
+            "challenge": {
+                "challenge": "quwoGA7zxWO22V0vV9YtYtcjnKApB4TY5EWnR1YHI7Q",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": null,
+                "allowed_credential_hashes": []
+            },
+            "expectation": null,
+            "response": {
+                "id": "ZkSEQce6PrT4su4LYlDrSNduj5k",
+                "rawId": "ZkSEQce6PrT4su4LYlDrSNduj5k",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoicXV3b0dBN3p4V08yMlYwdlY5WXRZdGNqbktBcEI0VFk1RVduUjFZSEk3USIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAABg",
+                    "signature": "Z2FyYmFnZQ",
+                    "userHandle": "qF5EGLSvuOP7JnXPeog0YVBCVQ5Ty4MtR3xCdLlS1wo"
+                },
+                "ceremonyId": "ceremony-5eab11744b96"
+            },
+            "verdict": {
+                "ok": false,
+                "error": "SignatureInvalid",
+                "message": "The signature could not be verified.",
+                "events": [],
+                "challenge_left": false,
+                "stored": [
+                    {
+                        "sign_count": 5,
+                        "backup_state": false,
+                        "last_used_at": null
+                    }
+                ]
+            }
+        },
+        {
+            "name": "stored key not base64",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "pKRsm3mzOcM7o8ySLSHvZUrPNmHmFiH19NUH9ktJln8"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "uzhh2Y-BbHsA9-32KFtKHCfiR3w",
+                    "public_key": "not*base64",
+                    "user_handle": "pKRsm3mzOcM7o8ySLSHvZUrPNmHmFiH19NUH9ktJln8",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-64b617a1d8e3",
+            "challenge": {
+                "challenge": "r4XxVnWCNZ0THMdoCqUcgt5QPtv84Dw3hc_rSLoiMvQ",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": null,
+                "allowed_credential_hashes": []
+            },
+            "expectation": null,
+            "response": {
+                "id": "uzhh2Y-BbHsA9-32KFtKHCfiR3w",
+                "rawId": "uzhh2Y-BbHsA9-32KFtKHCfiR3w",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoicjRYeFZuV0NOWjBUSE1kb0NxVWNndDVRUHR2ODREdzNoY19yU0xvaU12USIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAABg",
+                    "signature": "MEYCIQDeyWO-X27XoNVKhIje_ggm8JRlwfL6K7HhIFIQhX8tIwIhALiA4Ohls1UsIc7jsFS8KmR2OL7h1pat8PMeto7wPgmL",
+                    "userHandle": "pKRsm3mzOcM7o8ySLSHvZUrPNmHmFiH19NUH9ktJln8"
+                },
+                "ceremonyId": "ceremony-64b617a1d8e3"
+            },
+            "verdict": {
+                "ok": false,
+                "error": "SignatureInvalid",
+                "message": "The signature could not be verified.",
+                "events": [],
+                "challenge_left": false,
+                "stored": [
+                    {
+                        "sign_count": 5,
+                        "backup_state": false,
+                        "last_used_at": null
+                    }
+                ]
+            }
+        },
+        {
+            "name": "stored key not a map",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "Y9BIF_Mv2veavcPbDscpaN38xwaZIO7imLN5fhmOFcQ"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "BKRv-TRjOTge5_XCJ1SHSVyLgEY",
+                    "public_key": "gA==",
+                    "user_handle": "Y9BIF_Mv2veavcPbDscpaN38xwaZIO7imLN5fhmOFcQ",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-ab89b989d421",
+            "challenge": {
+                "challenge": "UnC1wIogkNKaASASVKldtDipPmUX7t03YtHsbEta4RQ",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": null,
+                "allowed_credential_hashes": []
+            },
+            "expectation": null,
+            "response": {
+                "id": "BKRv-TRjOTge5_XCJ1SHSVyLgEY",
+                "rawId": "BKRv-TRjOTge5_XCJ1SHSVyLgEY",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiVW5DMXdJb2drTkthQVNBU1ZLbGR0RGlwUG1VWDd0MDNZdEhzYkV0YTRSUSIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAABg",
+                    "signature": "MEQCIEvQaNQHWj1eQaTCxjcYQuKDI4hURjiQ5rK1VSSRPrURAiBVS5aOuo5h1u9-hHrWBoDSXz46TmDFSITCmgTW8xqwUQ",
+                    "userHandle": "Y9BIF_Mv2veavcPbDscpaN38xwaZIO7imLN5fhmOFcQ"
+                },
+                "ceremonyId": "ceremony-ab89b989d421"
+            },
+            "verdict": {
+                "ok": false,
+                "error": "MalformedCbor",
+                "message": "The CBOR data is malformed.",
+                "events": [],
+                "challenge_left": false,
+                "stored": [
+                    {
+                        "sign_count": 5,
+                        "backup_state": false,
+                        "last_used_at": null
+                    }
+                ]
+            }
+        },
+        {
+            "name": "authenticator data too short",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "cnABcfGgR4PZbeK_byPDsNzGoKEDvXKqaoxNXPthmc8"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "S_7aD9K0L63r39rPQhW1Wpq9QvI",
+                    "public_key": "pQECAyYgASFYIDJqXph0hP8IxrLtzeAKpmo1aiDLGA6xC+Q+JnhOIEZgIlgghCtY9KUTKlEcyBcHiS9PEL5OdMvbDNjsjQ+zlm+hiuc=",
+                    "user_handle": "cnABcfGgR4PZbeK_byPDsNzGoKEDvXKqaoxNXPthmc8",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-d10d50c32ae5",
+            "challenge": {
+                "challenge": "JnnpY7o0uUWmj1yroa7mc3KtTIq0VIiAasjFdNaP1zA",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": null,
+                "allowed_credential_hashes": []
+            },
+            "expectation": null,
+            "response": {
+                "id": "S_7aD9K0L63r39rPQhW1Wpq9QvI",
+                "rawId": "S_7aD9K0L63r39rPQhW1Wpq9QvI",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiSm5ucFk3bzB1VVdtajF5cm9hN21jM0t0VElxMFZJaUFhc2pGZE5hUDF6QSIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "AQEBAQEBAQEBAQEBAQEBAQEBAQE",
+                    "signature": "MEQCIA0s03IS6hldkE_11WD3J0bFqNo1p1gnvVBXioW7F6CgAiBx8GdNqMbXU3vP4aI86JXE6rVmDhFmE1FDgAaMNWYWWA",
+                    "userHandle": "cnABcfGgR4PZbeK_byPDsNzGoKEDvXKqaoxNXPthmc8"
+                },
+                "ceremonyId": "ceremony-d10d50c32ae5"
+            },
+            "verdict": {
+                "ok": false,
+                "error": "InvalidAuthenticatorData",
+                "message": "The authenticator data is invalid.",
+                "events": [],
+                "challenge_left": false,
+                "stored": [
+                    {
+                        "sign_count": 5,
+                        "backup_state": false,
+                        "last_used_at": null
+                    }
+                ]
+            }
+        },
+        {
+            "name": "signature not base64url",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "UKjZlUOzYDaIg6zPdCFwc2sL1MaZrhp38DT0JNgF8bA"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "E3e6F2IISuSEJDvOtQwFegzm05s",
+                    "public_key": "pQECAyYgASFYIHMxjcSJvpEkwZo06Y5KdzkiI8w+TvJO9Cmlq/gxofZWIlgg15Tij+rLsAB+8vw9exMb0KeSreTDL/6OW17x59QNgS0=",
+                    "user_handle": "UKjZlUOzYDaIg6zPdCFwc2sL1MaZrhp38DT0JNgF8bA",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-9d54c02d125e",
+            "challenge": {
+                "challenge": "DfubRYYkmJ8NEu1-6YVBrx2AUJs4JO5zpdDyocQ9b_g",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": null,
+                "allowed_credential_hashes": []
+            },
+            "expectation": null,
+            "response": {
+                "id": "E3e6F2IISuSEJDvOtQwFegzm05s",
+                "rawId": "E3e6F2IISuSEJDvOtQwFegzm05s",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiRGZ1YlJZWWttSjhORXUxLTZZVkJyeDJBVUpzNEpPNXpwZER5b2NROWJfZyIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAAAQ",
+                    "signature": "MEYCIQCneuujb0XJnS9dI65YAYx-JOaFvzCwhYgWFwKiGdTmHAIhAPzAFPis482EF8pZ8Z_Bm0WCovjGfhGZ5sWFHpIUhne3/",
+                    "userHandle": "UKjZlUOzYDaIg6zPdCFwc2sL1MaZrhp38DT0JNgF8bA"
+                },
+                "ceremonyId": "ceremony-9d54c02d125e"
+            },
+            "verdict": {
+                "ok": false,
+                "error": "InvalidClientData",
+                "message": "The client data is invalid.",
+                "events": [],
+                "challenge_left": true,
+                "stored": [
+                    {
+                        "sign_count": 5,
+                        "backup_state": false,
+                        "last_used_at": null
+                    }
+                ]
+            }
+        },
+        {
+            "name": "empty user handle is none",
+            "now": "2026-12-04T23:10:46Z",
+            "config": [],
+            "owners": [
+                {
+                    "type": "user",
+                    "handle": "WShja182f-7KpAqZnBDh-F-M3z7QcDwb8e125KzK3lk"
+                }
+            ],
+            "stored": [
+                {
+                    "owner": 0,
+                    "credential_id": "GX0XpXm-TrNSJ4OmSMe8MYKPzrI",
+                    "public_key": "pQECAyYgASFYIJxG2sdwmceb7ZUvfVYXhAjlkEEvHhkbHN7k7bTqAz/rIlggEWKcHuS+Av8iyRplSgT7aqrxrCDEyfz6tcFswj39X/0=",
+                    "user_handle": "WShja182f-7KpAqZnBDh-F-M3z7QcDwb8e125KzK3lk",
+                    "sign_count": 5,
+                    "backup_eligible": false,
+                    "backup_state": false,
+                    "trashed": false
+                }
+            ],
+            "ceremony_id": "ceremony-da78b847fc8e",
+            "challenge": {
+                "challenge": "dnRoHjOvMTYE_ohzGakkz5MnZxawQ9MN48X9Pu7CvQs",
+                "user_verification": "required",
+                "algorithms": [
+                    -7,
+                    -257
+                ],
+                "type": "authentication",
+                "user_handle": "WShja182f-7KpAqZnBDh-F-M3z7QcDwb8e125KzK3lk",
+                "allowed_credential_hashes": [
+                    "a5a9f8074317d720391e598e416f81d7ebf64411ea3d95b871d4a53ec7cf50ef"
+                ]
+            },
+            "expectation": null,
+            "response": {
+                "id": "GX0XpXm-TrNSJ4OmSMe8MYKPzrI",
+                "rawId": "GX0XpXm-TrNSJ4OmSMe8MYKPzrI",
+                "type": "public-key",
+                "response": {
+                    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiZG5Sb0hqT3ZNVFlFX29oekdha2t6NU1uWnhhd1E5TU40OFg5UHU3Q3ZRcyIsIm9yaWdpbiI6Imh0dHBzOlwvXC9leGFtcGxlLmNvbSIsImNyb3NzT3JpZ2luIjpmYWxzZX0",
+                    "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAABg",
+                    "signature": "MEYCIQCVhKbg7kUESeBB8bG7Ym2GVPSaKbnnmk3-Xy3y49SNBgIhAJHV1l0L73u-7UB62ys4j0dy6pqpFPa9ukww2tkTD38i",
+                    "userHandle": ""
+                },
+                "ceremonyId": "ceremony-da78b847fc8e"
+            },
+            "verdict": {
+                "ok": true,
+                "passkey": 0,
+                "events": [
+                    {
+                        "event": "PasskeyAuthenticated"
+                    }
+                ],
+                "challenge_left": false,
+                "stored": [
+                    {
+                        "sign_count": 6,
+                        "backup_state": false,
+                        "last_used_at": "2026-12-04T23:10:46Z"
+                    }
+                ]
+            }
+        }
+    ]
+}

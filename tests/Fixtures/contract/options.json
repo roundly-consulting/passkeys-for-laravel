@@ -1,0 +1,139 @@
+{
+    "creation": {
+        "ceremonyId": "ceremony-0001",
+        "publicKey": {
+            "rp": {
+                "id": "example.com",
+                "name": "Example \"Inc\" / Ä"
+            },
+            "user": {
+                "id": "XFxcXFxcXFxcXFxcXFxcXFxcXFxcXFxcXFxcXFxcXFw",
+                "name": "ada@example.com",
+                "displayName": "Ada Lovelace"
+            },
+            "challenge": "KioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKio",
+            "pubKeyCredParams": [
+                {
+                    "type": "public-key",
+                    "alg": -7
+                },
+                {
+                    "type": "public-key",
+                    "alg": -257
+                },
+                {
+                    "type": "public-key",
+                    "alg": -8
+                }
+            ],
+            "timeout": 60000,
+            "attestation": "direct",
+            "excludeCredentials": [
+                {
+                    "type": "public-key",
+                    "id": "oaGhoaGhoaGhoaGhoaGhoaGhoaE",
+                    "transports": [
+                        "internal",
+                        "hybrid"
+                    ]
+                },
+                {
+                    "type": "public-key",
+                    "id": "____"
+                }
+            ],
+            "authenticatorSelection": {
+                "residentKey": "preferred",
+                "requireResidentKey": false,
+                "userVerification": "preferred",
+                "authenticatorAttachment": "cross-platform"
+            }
+        }
+    },
+    "creation_minimal": {
+        "ceremonyId": "ceremony-0002",
+        "publicKey": {
+            "rp": {
+                "id": "example.com",
+                "name": "Example"
+            },
+            "user": {
+                "id": "AAAAAAAAAAAAAAAAAAAAAA",
+                "name": "42",
+                "displayName": "42"
+            },
+            "challenge": "AAAAAAAAAAAAAAAAAAAAAA",
+            "pubKeyCredParams": [
+                {
+                    "type": "public-key",
+                    "alg": -7
+                },
+                {
+                    "type": "public-key",
+                    "alg": -257
+                }
+            ],
+            "timeout": 1,
+            "attestation": "none",
+            "excludeCredentials": [],
+            "authenticatorSelection": {
+                "residentKey": "required",
+                "requireResidentKey": true,
+                "userVerification": "required"
+            }
+        }
+    },
+    "request": {
+        "ceremonyId": "ceremony-0003",
+        "publicKey": {
+            "challenge": "KioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKio",
+            "rpId": "example.com",
+            "timeout": 120000,
+            "userVerification": "discouraged",
+            "allowCredentials": [
+                {
+                    "type": "public-key",
+                    "id": "oaGhoaGhoaGhoaGhoaGhoaGhoaE",
+                    "transports": [
+                        "usb"
+                    ]
+                }
+            ]
+        }
+    },
+    "request_discoverable": {
+        "ceremonyId": "ceremony-0004",
+        "publicKey": {
+            "challenge": "AAAAAAAAAAAAAAAAAAAAAA",
+            "rpId": "example.com",
+            "timeout": 60000,
+            "userVerification": "required",
+            "allowCredentials": []
+        }
+    },
+    "creation_bytes": "{\"ceremonyId\":\"ceremony-0001\",\"publicKey\":{\"rp\":{\"id\":\"example.com\",\"name\":\"Example \\\"Inc\\\" \\/ \\u00c4\"},\"user\":{\"id\":\"XFxcXFxcXFxcXFxcXFxcXFxcXFxcXFxcXFxcXFxcXFw\",\"name\":\"ada@example.com\",\"displayName\":\"Ada Lovelace\"},\"challenge\":\"KioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKio\",\"pubKeyCredParams\":[{\"type\":\"public-key\",\"alg\":-7},{\"type\":\"public-key\",\"alg\":-257},{\"type\":\"public-key\",\"alg\":-8}],\"timeout\":60000,\"attestation\":\"direct\",\"excludeCredentials\":[{\"type\":\"public-key\",\"id\":\"oaGhoaGhoaGhoaGhoaGhoaGhoaE\",\"transports\":[\"internal\",\"hybrid\"]},{\"type\":\"public-key\",\"id\":\"____\"}],\"authenticatorSelection\":{\"residentKey\":\"preferred\",\"requireResidentKey\":false,\"userVerification\":\"preferred\",\"authenticatorAttachment\":\"cross-platform\"}}}",
+    "request_bytes": "{\"ceremonyId\":\"ceremony-0003\",\"publicKey\":{\"challenge\":\"KioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKio\",\"rpId\":\"example.com\",\"timeout\":120000,\"userVerification\":\"discouraged\",\"allowCredentials\":[{\"type\":\"public-key\",\"id\":\"oaGhoaGhoaGhoaGhoaGhoaGhoaE\",\"transports\":[\"usb\"]}]}}",
+    "challenge": {
+        "challenge": "KioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKio",
+        "user_verification": "preferred",
+        "algorithms": [
+            -7,
+            -257
+        ],
+        "type": "authentication",
+        "user_handle": "XFxcXFxcXFxcXFxcXFxcXFxcXFxcXFxcXFxcXFxcXFw",
+        "allowed_credential_hashes": [
+            "de6f906585dc76206169be3795b2325c4c0dca689dbc4aa4202f10cdaba2da1c"
+        ]
+    },
+    "challenge_from_partial": {
+        "challenge": "abc",
+        "user_verification": "preferred",
+        "algorithms": [
+            -7
+        ],
+        "type": "registration",
+        "user_handle": null,
+        "allowed_credential_hashes": []
+    }
+}
